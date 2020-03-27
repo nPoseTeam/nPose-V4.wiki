@@ -36,4 +36,4 @@ This completes the nPose setup for a single sitter who is animated with "meditat
 
 To expand this nPose object and add more pose sets, add another animation to the nPose object and create another SET type notecard to drive this animation and follow the same instructions to add the contents as described above.  Add this notecard to the same nPose object and you will see another button when clicking for menu to select this pose.
 
-Next add a second seat for Couples [[Adding Couples Sitters]].
+Next add a second seat for Couples: [[Adding Couples Sitters]].
