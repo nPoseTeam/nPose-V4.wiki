@@ -15,3 +15,5 @@ Edit this adjuster and move it as described before to position this animesh adju
 Copy the line in local and replace that second line in the SET:DEFAULT notecard.
 
 Now we have the simplest couples pose set built and ready for operation.
+
+Next see how to set up multiple seats where each individual can select their own poses without bothering other sitters: [[Adding Multiple Singles]].
