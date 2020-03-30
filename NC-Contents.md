@@ -56,7 +56,7 @@ There are several key words that nPose is looking for when processing lines with
 | [OPTION](#option)           | 3.00 - ∞               |
 | [DOCARD](#docard)           | 3.10 - ∞               |
 | [PLUGINMENU](#pluginmenu)   | 3.00 - ∞               |
-| DEF                         | 4.00 - ∞               |
+| [DEF](#def)                         | 4.00 - ∞               |
 |                             |                        |
 |                             |                        |
 
