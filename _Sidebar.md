@@ -19,7 +19,7 @@
     * [[Button Permissions]]
     * [[User Defined Permission]]
       * [[UDP Register]]
-    * [[Multi Language Menus]]
+    * [[Multi Language Menu]]
   * [[System Menu Plugins]]
   * [Known plugins](https://github.com/topics/npose-plugin)
 
