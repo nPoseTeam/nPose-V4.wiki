@@ -527,7 +527,7 @@ Defines a new NC command. Should be used inside the `.init` NC only.
 
 The syntax is as follows:
 
-* `PLUGINCOMMAND|commandName|linkMessageNumber
+* `DEF|keyword|seat#=setting[|seat#=setting]
 
 Keywords (case insensitive):
 
@@ -543,4 +543,4 @@ seatPerm could prevent others from sitting a certain seat and reserve that seat 
 
 - DEF|seatPerm|1=owner|2=group|3=public
 
-[TOP](
+[TOP](NC-Contents)
