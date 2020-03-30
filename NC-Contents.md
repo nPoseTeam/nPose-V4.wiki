@@ -65,7 +65,7 @@ There are several key words that nPose is looking for when processing lines with
 | command                         | required nPose Version |
 | ------------------------------- | ---------------------- |
 | [LINKMSG](#linkmsg)             | 0.xx? - ∞              |
-| [PAUSE](#pause)                 | 2.00 - ∞               |
+| [~~PAUSE~~](#pause)                 | 2.00 - ∞               |
 | [UDPBOOL](#udpbool-udplist)     | 3.00 - ∞               |
 | [UDPLIST](#udpbool-udplist)     | 3.10 - ∞               |
 | [MACRO](#macro)                 | 3.00 - ∞               |
@@ -290,6 +290,13 @@ The optional %AVKEY% is used when a specific command needs to know who touched t
 The optional 'pauseTime' is specifically intended for use when a prop is rezzed and that prop needs time to rez and get scripts up and running before nPose sends a message to the prop (such as temp attach commands).
 
 _Note: Try hard to not use the 'pauseTime' (it is evil), use the [TIMER](#timer) command instead._
+
+[TOP](NC-Contents)
+
+### ~~PAUSE~~
+Marked as depreciated.
+
+Try hard to avoid this command (it is evil), use the [TIMER](#timer) command instead._
 
 [TOP](NC-Contents)
 
