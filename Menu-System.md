@@ -21,5 +21,5 @@ IMPORTANT: PLEASE REMEMBER THAT ANY NOTECARDS NOT LISTED IN THE '.Change Menu Or
 
 ### Extra Notes
 
-There are cases where it does not make sense for some sitters to see specific menu buttons.  The nPose system allows us to limit who can see and use these specific buttons by using [Button Permissions](https://github.com/nPoseTeam/nPose-V3/wiki/Button-Permissions).
+There are cases where it does not make sense for some sitters to see specific menu buttons.  The nPose system allows us to limit who can see and use these specific buttons by using [Button Permissions](https://github.com/nPoseTeam/nPose-V4/wiki/Button-Permissions).
 
