@@ -31,4 +31,4 @@
 * Internals
   * [Known LinkMessage numbers](https://github.com/nPoseTeam/nPose-V3/blob/master/Tools/UniversalLinkMessageListener(nPose).lsl)
   * [[NC Reader]]
-    * [[NC Reader Link Messages]]
+    * [[NC Reader_Link messages]]
