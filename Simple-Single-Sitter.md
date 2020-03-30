@@ -11,7 +11,7 @@ One more item is needed to complete the nPose object and allow an Avatar to sit 
 - `This first vector is the position vector used to position the sitter relative to the nPose enabled object.  This line is simply giving nPose something to get us started.  nPose will give us better numbers in a moment.`
 - `This second vector is the rotation vector used for setting the rotation information used by the nPose object.`
 
-Save this notecard and reset the scripts so that nPose scripts will read the .init notecard and load the SET:DEFAULTCARD.  See more about notecard names [Here](https://github.com/nPoseTeam/nPose-V3/wiki/NC-Names).
+Save this notecard and reset the scripts so that nPose scripts will read the .init notecard and load the SET:DEFAULTCARD.  See more about notecard names [Here](https://github.com/nPoseTeam/nPose-V4/wiki/NC-Names).
 
 Now this object will be functional and any single Avatar can sit this object.
 
