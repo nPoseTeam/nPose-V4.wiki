@@ -1,6 +1,6 @@
 Pick a single animation from your inventory to be used to animate a sitter and add it to the contents of the object.  For the purpose of this document, I will use the animation named "meditation".  If you don't have this animation, any that you have in your inventory will work.
 
-One more item is needed to complete the nPose object and allow an Avatar to sit and use "meditate".  Open the SET:DEFAULTCARD notecard and add a line to tell nPose which animation and where to position our Avatar.  See [NC-Names](#nc names) for more about notecard names:
+One more item is needed to complete the nPose object and allow an Avatar to sit and use "meditate".  Open the SET:DEFAULTCARD notecard and add a line to tell nPose which animation and where to position our Avatar.
 
 `XANIM|1|meditation|<0.0, 0.0, 0.0>|<0.0, 0.0, 0.0>`
 
