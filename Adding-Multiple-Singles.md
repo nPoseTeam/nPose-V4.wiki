@@ -1,6 +1,6 @@
 This works for all  singles sitters.  All seats can have a line in a singles notecard but only the menu user will change.
 
-For example we can use the following notecard for our SET:Meditate notecard and as these lines are written, every seat will run the meditation animation whenever any sitter clicks the menu button.  Be sure that the SEAT_INIT|4 line is in the .init notecard to support four sitters.  The end result is that all sitters in the following seats will change animations:
+For example we can use the following for our SET:DEFAULTCARD notecard and as these lines are written, every sitter will run the meditation animation whenever any sitter clicks the menu button.  Be sure that the SEAT_INIT|4 line is in the .init notecard to support four sitters.  The end result is that all sitters in the following seats will change animations:
 
 ```
   XANIM|1|meditation|<0.70354, 0.68508, 0.80000>|<0.00001, 0.00000, -135.00040>|
