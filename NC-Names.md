@@ -5,7 +5,7 @@ This NC will be read and executed once after a script reset. Here you can define
 ## Menu NCs
 
 ### Definitions
-![](images/NCNames.png)
+[[https://github.com/nPoseTeam/nPose-V4/wiki/images/NCNames.png]]
 
 NC Name: is the name of the NC in the object inventory. It consists of the path and optional permissions.
 
