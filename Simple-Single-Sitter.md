@@ -1,3 +1,28 @@
+Rez a box and edit it.  In the Object tab of the edit window change the size of the box as follows:
+* `X=2 meters`
+* `y=2 meters`
+* `z=.2 meters`
+
+Add the following scripts from the nPose V4.00 folder in your inventory:  
+* nPose Core V4.00
+* nPose Dialog V4.00
+* nPose Menu V4.00
+* nPose NC Reader V4.00
+* nPose Slave V4.00
+
+Add the following notecards from the nPose V4.00 Utility Notecards folder in your inventory:   
+* .init
+* SET:DEFAULTCARD
+* SET:Utilities:Admin:Adjust
+* SET:Utilities:Admin:PosDump
+* SET:Utilities:Admin:StopAdjust
+* SET:Utilities:Admin:Unsit
+* SET:Utilities:Admin{owner}
+* SET:Utilities:ChangeSeat{seated}
+* SET:Utilities:Offsets{seated}
+* SET:Utilities:Swap1-2{1~2}
+* SET:Utilities:Sync
+
 Pick a single animation from your inventory to be used to animate a sitter and add it to the contents of the object.  For the purpose of this document, I will use the animation named "meditation".  If you don't have this animation, any that you have in your inventory will work.
 
 One more item is needed to complete the nPose object and allow an Avatar to sit and use "meditate".  Open the SET:DEFAULTCARD notecard and add a line to tell nPose which animation and where to position our Avatar.
@@ -37,6 +62,6 @@ When the seated Avatar is in a position that suits your needs, copy the last lin
 
 This completes the nPose setup for a single sitter who is animated with "meditation" animation.
 
-To expand this nPose object and add more pose sets, add another animation to the nPose object and create another SET type notecard to drive this animation and follow the same instructions to add the contents as described above.  Add this notecard to the same nPose object and you will see another button when clicking for menu to select this pose.
+To expand this nPose object and add more pose sets, add another animation to the nPose object and create another SET type notecard to drive this new animation and follow the same instructions to add the contents as described above.  Add this notecard to the same nPose object and you will see another button when clicking for menu to select this pose.
 
 Next add a second seat for Couples: [[Adding Couples Sitters]].
