@@ -56,9 +56,11 @@ It is possible that the position of our Avatar is correct but not likely.  The f
 An Adjuster will be rezzed right where you should be if seated.  If your animation file has copy permissions the adjuster will have a female animesh character attached.  Change the gender of the animesh by clicking the adjuster if needed.  Edit and move this adjuster to the position which best suits your needs.  The new position and information will be sent to your local chat which will look like the line we added to the SET:DEFAULTCARD notecard.  Each time the Adjuster is moved, a new line of information will be sent to local.
 
 When the seated Avatar is in a position that suits your needs, copy the last line from local and replace the line in the SET:DEFAULTCARD notecard for permanent adjustments to be used.  This is an example of the output nPose will send you:    
-   `Set card for this data is 'SET:DEFAULTCARD', SeatNumber: 1`
+```
+  Set card for this data is 'SET:DEFAULTCARD', SeatNumber: 1
 
-   `XANIM|1|meditation|<0.704, 0.685, 1.188>|<0, 0, -135>`
+  XANIM|1|meditation|<0.704, 0.685, 1.188>|<0, 0, -135>
+```
 
 This completes the nPose setup for a single sitter who is animated with "meditation" animation.
 
