@@ -15,7 +15,7 @@ Save this notecard and reset the scripts so that nPose scripts will read the .in
 
 Now this object will be functional and any single Avatar can sit this object.
 
-To discover what nPose is now capable of, click for menu and see a button named "DEFAULTCARD" derived from the notecard name we just added the line above in.  We also see the "Utilities" button derived from the notecards we originally added to the object contents.
+To discover what nPose is now capable of, click for menu and see a button named "DEFAULTCARD" derived from the notecard name.  We just added the line inside of this notecard.  We also see the "Utilities" button derived from the notecards we originally added to the object contents.
 
 ### Adjusting The position and rotation of the animation
 
