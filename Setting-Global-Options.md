@@ -15,8 +15,8 @@ There are some options to set up how nPose will react in certain situations.  Th
 | [quietAdjusters](#quietadjusters)   | 3.00 - ∞               | bool: 0/1        | 0       | Turn this on to quiet new position reporting by the adjusters, and also adjuster reporting when clicked. PosDump will still report all positions/rotations. |
 | [seatAssignList](#seatassignlist)   | 3.10 - ∞               | list of CSV      | a       | with this list you can define which seat a new sitter gets   |
 | [useDisplayNames](#usedisplaynames) | 3.00 - ∞               | bool: 0/1        | 1       | Turn this on to see sitter's display name in ChangeSeats menu. |
-| onMenuForbiddenMessage              | 4.00 - ∞               | text             | blank   | the message will be send to you via llRegionSayTo if you press a button that is no longer valid. Default: blank (no Message) |
-| onMenuForbiddenRemenu               | 4.00 - ∞               | bool: 0/1        | 1       | remenu with a valid path as near as possible to your current selection.) |
+| onMenuForbiddenMessage              | 4.00 - ∞               | text             | blank   | (experimental) the message will be send to you via llRegionSayTo if you press a button that is no longer valid. Default: blank (no Message) |
+| onMenuForbiddenRemenu               | 4.00 - ∞               | bool: 0/1        | 1       | (experimental) remenu with a valid path as near as possible to your current selection.) |
 
 Syntax for Options:   
 `OPTION|option=value[|option=value]`    
