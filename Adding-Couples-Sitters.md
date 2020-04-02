@@ -12,7 +12,7 @@ Adding a second seat to the nPose object is very simple.  Follow these instructi
 
 When Utilities/Admin/Adjust is clicked two Adjusters will be rezzed, one for each sitter.
 Edit this adjuster and move it as described in [[Simple Single Sitter]] to position this animesh adjuster in the desired position.
-Copy the line in local and replace that second line in the SET:DEFAULT notecard.
+Copy the line in local and replace that second line in the SET:DEFAULTCARD notecard.
 
 Now we have the simplest couples pose set built and ready for operation.
 
