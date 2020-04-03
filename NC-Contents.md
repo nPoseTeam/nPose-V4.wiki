@@ -208,25 +208,23 @@ The syntax is as follows:
 
 - [TEMP]ATTACH|target[|attachmentPoint[|allowInsecureMessages[|PermissionRequestTimeout[|AttachTimeout]]]]
 
-      //target: Avatar UUID or seat number
+      target: Avatar UUID or seat number
       
-      //attachmentPoint: integer, see http://wiki.secondlife.com/wiki/LlAttachToAvatarTemp
+      attachmentPoint: integer, see http://wiki.secondlife.com/wiki/LlAttachToAvatarTemp
       
-      //allowInsecureMessages: if a prop gets temp attached to a user different to the nPose object owner,
-      //  the communication from this prop to its parent is blocked per default for security reasons.
-      //  But there may be some cases where you want to allow the communication to the parent.
-      //  0: (default) no communication to the parent if the owner changes.
-      //     This is secure.
-      //  1: communication to the parent is allowed if the prop is set to noMod for next owner.
-      //     This should be fairly secure *** as long as the prop doesn't rez any new prop ***
-      //  2: communication to the parent is allowed.
-      //     This is totaly unsecure and allows the next owner to control your nPose Object
+      allowInsecureMessages: if a prop gets temp attached to a user different to the nPose object owner,
+        the communication from this prop to its parent is blocked per default for security reasons.
+        But there may be some cases where you want to allow the communication to the parent.
+        0: (default) no communication to the parent if the owner changes.
+           This is secure.
+        1: communication to the parent is allowed if the prop is set to noMod for next owner.
+           This should be fairly secure *** as long as the prop doesn't rez any new prop ***
+        2: communication to the parent is allowed.
+           This is totaly unsecure and allows the next owner to control your nPose Object
+      PermissionRequestTimeout: float, seconds, default=60; If set to 0: no timeout -> the prop will not die
+      AttachTimeout: float, seconds, default=5; (From the LSL wiki: The attach step is not guaranteed to succeed) If set to 0: no timeout -> the prop will not die
       
-      //PermissionRequestTimeout: float, seconds, default=60; If set to 0: no timeout -> the prop will not die
-      
-      //AttachTimeout: float, seconds, default=5; (From the LSL wiki: The attach step is not guaranteed to succeed) If set to 0: no timeout -> the prop will not die
-      
-      The optional settings work just fine with their default settings and in almost all cases can be ignored.
+      _**NOTE:  The optional settings work just fine with their default settings and in almost all cases can be ignored.**_
 
   For example, use the following line to temp attach a sword to the right hand:
 
