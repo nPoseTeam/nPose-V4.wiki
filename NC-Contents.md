@@ -149,7 +149,7 @@ The syntax is as follows:
 
 The syntax is written this way to indicate that groupNumber and also quiet are optional.
 
-_NOTE: For nPose control of props, props must have the prop plugin within their contents.  If not these props will stay rezzed until they are manually deleted by owner._
+_**NOTE: For nPose control of props, props must have the prop plugin within their contents.  If not these props will stay rezzed until they are manually deleted by owner.**_
 
 
 [TOP](NC-Contents)
