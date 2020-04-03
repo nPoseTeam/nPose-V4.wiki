@@ -139,12 +139,12 @@ The process of allowing each sitter to select a pose (SCHMO action replacement) 
 **This command works only if you use the [prop script](https://github.com/nPoseTeam/nPose-Prop-Plugin) V1.00 or newer.**  
 The syntax is as follows:
 
-* `PROP|propName|<0,0,0>|<0,0,0>[|groupNumber|[quiet]]`
+* `PROP|propName|<propPosition>|<propRotation>[|groupNumber|[quiet]]`
 
 `propName`: string, the name of the object you want to rez.<br />
 `propPosition`: vector, position is an offset referenced from the prim that the core script is in. The position vector can be anywhere within a sim the owner has permissions to build.<br />
 `propRotation`: vector (euler, degrees), rotation is an offset referenced from the prim that the core script is in.<br />
-`groupNumber`: integer (0-15), default: 0, a freely chosen number. specialty: Props with the groupNumber 0 will die whenever the default NC or a NC with an ANIM command is read.<br />
+`groupNumber`: integer (0-15), default: 0, a freely chosen number. specialty: Props with the groupNumber 0 will die whenever the default NC or a NC with an XANIM command is read.<br />
 `quiet`: string, prop will have new position reporting suppressed. This is so that moving props do not flood local chat with information when props are meant to move.<br />
 
 The syntax is written this way to indicate that groupNumber and also quiet are optional.
@@ -186,7 +186,7 @@ The propNameSpace will most likely always be blank.
 
 An example of how to make all props die:
 
-- `PROP_DO|*|*||DIE`
+- `PROP_DO|*|*||DIE`  This command will remove all props, including attached or temp attached due to `*` wildcards for propName and propGroupNumber.
 
 [TOP](NC-Contents)
 
@@ -228,7 +228,7 @@ The syntax is as follows:
 
   For example, use the following line to temp attach a sword to the right hand:
 
-PROP_DO||||TEMPATTACH|%AVKEY%|6
+PROP_DO|sword|||TEMPATTACH|%AVKEY%|6
 
 `target can either be user's uuid or a seat#`
 
@@ -288,6 +288,8 @@ The optional %AVKEY% is used when a specific command needs to know who touched t
 The optional 'pauseTime' is specifically intended for use when a prop is rezzed and that prop needs time to rez and get scripts up and running before nPose sends a message to the prop (such as temp attach commands).
 
 _Note: Try hard to not use the 'pauseTime' (it is evil), use the [TIMER](#timer) command instead._
+
+It is recommended to use [PLUGINCOMMAND](#plugincommand) rather than LINKMSG because it is self documenting as well as added benifits including ease of configuring data information in a notecard line.
 
 [TOP](NC-Contents)
 
