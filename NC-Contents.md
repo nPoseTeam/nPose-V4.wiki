@@ -9,8 +9,8 @@ There are several key words that nPose is looking for when processing lines with
 | ~~[ANIM](#anim)~~               | 0.xx - ∞               |
 | ~~[SCHMO](#schmo-and-schmoe)~~  | 2.00 - ∞               |
 | ~~[SCHMOE](#schmo-and-schmoe)~~ | 2.00 - ∞               |
-| [XANIM](#xanim)                 | 4.00 - ∞               |
 | [SEAT_INIT](#seat init)         | 4.00 - ∞               |
+| [XANIM](#xanim)                 | 4.00 - ∞               |
 
 ## Props
 
@@ -132,6 +132,18 @@ The process of allowing each sitter to select a pose (SCHMO action replacement) 
 1. Create `XANIM` lines in a notecard for all of the seats that will be limited to the menu users' UUID.
 2. Adjust the pose for each of the seats.
 3. Use a 'line permission' following the XANIM in each of the lines:  `XANIM{seat#}|seat#|animationName|position vector|rotation vector||` .  This will only run the single XANIM line associated with the seat# where the menu user is seated.
+
+[TOP](NC-Contents)
+
+### SEAT_INIT
+
+The syntax is as follows:
+
+* `SEAT_INIT|numberOfSeatsRequired`   
+
+The `SEAT_INIT` is a required command if this build will have sitters.  The only purpose of this command is to create a place in memory to hold information nPose needs to animate a seated Avatar.  
+ 
+The best place for `SEAT_INIT` line is inside the .init notecard.  It can go inside other notecards but unless for some reason the number of seats needed for this build changes, use the .init notecard.
 
 [TOP](NC-Contents)
 
