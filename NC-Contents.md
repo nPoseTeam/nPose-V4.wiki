@@ -123,7 +123,7 @@ If the core sees only one line in the notecard, it will setup nPose to have only
 
 ###### Couples or groups of seats:
 
-In any one notecard, any number of `XANIM` lines are allowed up to the total number of seats created by the `SEAT_INIT`.  This offers the option of changing a group of seat information, such as a couple (SCHMOE action replacement).
+In any one notecard, any number of `XANIM` lines are allowed up to the total number of seats created by the `SEAT_INIT`.  This offers the option of changing a group of seat information, such as a couple.
 
 ###### Singles sitters within a group of sitters:
 
