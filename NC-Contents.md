@@ -10,6 +10,7 @@ There are several key words that nPose is looking for when processing lines with
 | ~~[SCHMO](#schmo-and-schmoe)~~  | 2.00 - ∞               |
 | ~~[SCHMOE](#schmo-and-schmoe)~~ | 2.00 - ∞               |
 | [XANIM](#xanim)                 | 4.00 - ∞               |
+| [SEAT_INIT](#seat init)         | 4.00 - ∞               |
 
 ## Props
 
