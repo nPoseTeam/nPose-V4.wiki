@@ -313,7 +313,6 @@ Example:
 `ON_SIT|1|PROP|propName|<0,0,0>|<0,0,0>` rezzes the prop propName if someone sits on a particular seat.
 
 _Note: This works like the old SATMSG but has an improved, more flexible syntax._  
-_Note: If you use `ANIM` and `ON_SIT` commands in one notecard make sure to write the `ON_SIT` commands somewhere AFTER the corresponding `ANIM` command._
 
 [TOP](NC-Contents)
 
@@ -330,7 +329,6 @@ Example:
 `ON_UNSIT|1|PROPDIE` removes all props if someone leaves a particular seat.
 
 _Note: This works like the old NOTSATMSG but has an improved, more flexible syntax._  
-_Note: If you use `ANIM` and `ON_UNSIT` commands in one notecard make sure to write the `ON_UNSIT` commands somewhere AFTER the corresponding `ANIM` command._
 
 [TOP](NC-Contents)
 
