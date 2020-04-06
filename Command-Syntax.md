@@ -41,7 +41,7 @@ All commands syntax are covered in this documenunt.
 ### COPY
 
 
-[TOP](#copy)
+[[Command Syntax]]
 
 ### DEF
 
