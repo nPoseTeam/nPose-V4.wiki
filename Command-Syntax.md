@@ -5,7 +5,7 @@ All commands syntax are covered in this documenunt.
 
 |Command      | Syntax     |
 | ----------- | -----------|
-| [COPY](#seat_init)     | `COPY|item[|item...]`      |
+| [COPY](#copy)     | `COPY|item[|item...]`      |
 | [DEF](#def)    |`DEF|keyword|seat#=setting[|seat#=setting]`                                |
 | [DEFAULTCARD](#defaultcard)    |`DEFAULTCARD|ncName`                                |
 | [DIE](#die)    |`Used with [PROP_DO](Command-Syntax#prop_do)'                                |
@@ -24,7 +24,7 @@ All commands syntax are covered in this documenunt.
 | [ON_UNSIT](#on_unsit)     | `ON_UNSIT|csv seat#|nPose command`                                |
 | [OPTION](#option)    |  `OPTION|optionName=optionValue[|optionName=optionValue[|...]]`                               |
 | [PARENT_DO](#parent_do)     |   `PARENT_DO|nPose command`                              |
-| [PLUGINCOMMAND](#pluginmenu)       |   `PLUGINCOMMAND|commandName|linkMessageNumber`                             |
+| [PLUGINCOMMAND](#plugincommand)       |   `PLUGINCOMMAND|commandName|linkMessageNumber`                             |
 | [PLUGINMENU](#pluginmenu)       |  `PLUGINMENU|pluginName|[pluginMenuParameters[|pluginActionParameters]]`                              |
 | [POS](#pos)        |   `POS|pos`                             |
 | [PROP](#prop)        |`PROP|propName|<propPosition>|<propRotation>[|groupNumber|[quiet]]`                                |
