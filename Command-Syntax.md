@@ -41,189 +41,189 @@ All commands syntax are covered in this documenunt.
 ### COPY
 
 
-[TOP](NC-Contents)
+[TOP](Command Syntax)
 
 ### DEF
 
 
-[TOP](NC-Contents)
+[TOP](Command Syntax)
 
 ### DEFAULTCARD
 
 
 
-[TOP](NC-Contents)
+[TOP](Command Syntax)
 
 ### DIE
 
 
 
-[TOP](NC-Contents)
+[TOP](Command Syntax)
 
 ### LINKMSG
 
 
 
-[TOP](NC-Contents)
+[TOP](Command Syntax)
 
 ### MACRO
 
 
 
-[TOP](NC-Contents)
+[TOP](Command Syntax)
 
 ### MENUPROMPT
 
 
 
-[TOP](NC-Contents)
+[TOP](Command Syntax)
 
 ### ON_ALL_EMPTY
 
 
 
-[TOP](NC-Contents)
+[TOP](Command Syntax)
 
 ### ON_ALL_FULL
 
 
 
-[TOP](NC-Contents)
+[TOP](Command Syntax)
 
 ### ON_ALL_NOT_EMPTY
 
 
 
-[TOP](NC-Contents)
+[TOP](Command Syntax)
 
 ### ON_ALL_NOT_FULL
 
 
 
-[TOP](NC-Contents)
+[TOP](Command Syntax)
 
 ### ON_ENTER
 
 
 
-[TOP](NC-Contents)
+[TOP](Command Syntax)
 
 ### ON_EXIT
 
 
 
-[TOP](NC-Contents)
+[TOP](Command Syntax)
 
 ### ON_LOST
 
 
 
-[TOP](NC-Contents)
+[TOP](Command Syntax)
 
 ### ON_NEW
 
 
 
-[TOP](NC-Contents)
+[TOP](Command Syntax)
 
 ### ON_SIT
 
 
 
-[TOP](NC-Contents)
+[TOP](Command Syntax)
 
 ### ON_UNSIT
 
 
 
-[TOP](NC-Contents)
+[TOP](Command Syntax)
 
 ### OPTION
 
 
 
-[TOP](NC-Contents)
+[TOP](Command Syntax)
 
 ### PARENT_DO
 
 
 
-[TOP](NC-Contents)
+[TOP](Command Syntax)
 
 ### PLUGINCOMMAND
 
 
 
-[TOP](NC-Contents)
+[TOP](Command Syntax)
 
 ### PLUGINMENU
 
 
 
-[TOP](NC-Contents)
+[TOP](Command Syntax)
 
 ### POS
 
 
 
-[TOP](NC-Contents)
+[TOP](Command Syntax)
 
 ### PROP
 
 
 
-[TOP](NC-Contents)
+[TOP](Command Syntax)
 
 ### PROP_DO
 
 
 
-[TOP](NC-Contents)
+[TOP](Command Syntax)
 
 ### ROT
 
 
 
-[TOP](NC-Contents)
+[TOP](Command Syntax)
 
 ### SEAT_INIT
 
 
 
-[TOP](NC-Contents)
+[TOP](Command Syntax)
 
 ### TEMPATTACH
 
 
 
-[TOP](NC-Contents)
+[TOP](Command Syntax)
 
 ### TIMER
 
 
 
-[TOP](NC-Contents)
+[TOP](Command Syntax)
 
 ### TIMER_REMOVE
 
 
 
-[TOP](NC-Contents)
+[TOP](Command Syntax)
 
 ### UDPBOOL
 
 
 
-[TOP](NC-Contents)
+[TOP](Command Syntax)
 
 ### UDPLIST
 
 
 
-[TOP](NC-Contents)
+[TOP](Command Syntax)
 
 ### XANIM
 
 
 
-[TOP](NC-Contents)
+[TOP](Command Syntax)
