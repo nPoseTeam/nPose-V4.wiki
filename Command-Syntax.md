@@ -41,84 +41,84 @@ All commands syntax are covered in this documenunt.
 ### COPY
 
 
-[TOP](Command Syntax)
+[TOP](#copy)
 
 ### DEF
 
 
-[TOP](Command Syntax)
+[TOP](#copy)
 
 ### DEFAULTCARD
 
 
 
-[TOP](Command Syntax)
+[TOP](#copy)
 
 ### DIE
 
 
 
-[TOP](Command Syntax)
+[TOP](#copy)
 
 ### LINKMSG
 
 
 
-[TOP](Command Syntax)
+[TOP](#copy)
 
 ### MACRO
 
 
 
-[TOP](Command Syntax)
+[TOP](#copy)
 
 ### MENUPROMPT
 
 
 
-[TOP](Command Syntax)
+[TOP](#copy)
 
 ### ON_ALL_EMPTY
 
 
 
-[TOP](Command Syntax)
+[TOP](#copy)
 
 ### ON_ALL_FULL
 
 
 
-[TOP](Command Syntax)
+[TOP](#copy)
 
 ### ON_ALL_NOT_EMPTY
 
 
 
-[TOP](Command Syntax)
+[TOP](#copy)
 
 ### ON_ALL_NOT_FULL
 
 
 
-[TOP](Command Syntax)
+[TOP](#copy)
 
 ### ON_ENTER
 
 
 
-[TOP](Command Syntax)
+[TOP](#copy)
 
 ### ON_EXIT
 
 
 
-[TOP](Command Syntax)
+[TOP](#copy)
 
 ### ON_LOST
 
 
 
-[TOP](Command Syntax)
+[TOP](command syntax)
 
 ### ON_NEW
 
