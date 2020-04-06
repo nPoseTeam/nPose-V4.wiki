@@ -35,7 +35,7 @@ All commands syntax are covered in this documenunt.
 | [TIMER](#timer)        |`TIMER|[(string)timerName]|(csv list)seconds|command`                                |
 | [TIMER_REMOVE](#timer_remove)     |`TIMER_REMOVE[|(csv list)Names]`                                |
 | [UDPBOOL](#udpbool)     |`UDPBOOL|udpName=udpValue[|udpName=udpValue[|...]]`                                |
-| [UDPLIST]#udplist)      |`UDPLIST|udpName=udpValue[|udpName=udpValue[|...]]`                                |
+| [UDPLIST](#udplist)      |`UDPLIST|udpName=udpValue[|udpName=udpValue[|...]]`                                |
 | [XANIM](#xanim)     |`XANIM|seat#|animationName|<0,0,0>|<0,0,0>[|facial[|seat name]]`                                |
 
 ### COPY
