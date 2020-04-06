@@ -118,112 +118,112 @@ All commands syntax are covered in this documenunt.
 
 
 
-[TOP](command syntax)
+[TOP](#copy)
 
 ### ON_NEW
 
 
 
-[TOP](Command Syntax)
+[TOP](#copy)
 
 ### ON_SIT
 
 
 
-[TOP](Command Syntax)
+[TOP](#copy)
 
 ### ON_UNSIT
 
 
 
-[TOP](Command Syntax)
+[TOP](#copy)
 
 ### OPTION
 
 
 
-[TOP](Command Syntax)
+[TOP](#copy)
 
 ### PARENT_DO
 
 
 
-[TOP](Command Syntax)
+[TOP](#copy)
 
 ### PLUGINCOMMAND
 
 
 
-[TOP](Command Syntax)
+[TOP](#copy)
 
 ### PLUGINMENU
 
 
 
-[TOP](Command Syntax)
+[TOP](#copy)
 
 ### POS
 
 
 
-[TOP](Command Syntax)
+[TOP](#copy)
 
 ### PROP
 
 
 
-[TOP](Command Syntax)
+[TOP](#copy)
 
 ### PROP_DO
 
 
 
-[TOP](Command Syntax)
+[TOP](#copy)
 
 ### ROT
 
 
 
-[TOP](Command Syntax)
+[TOP](#copy)
 
 ### SEAT_INIT
 
 
 
-[TOP](Command Syntax)
+[TOP](#copy)
 
 ### TEMPATTACH
 
 
 
-[TOP](Command Syntax)
+[TOP](#copy)
 
 ### TIMER
 
 
 
-[TOP](Command Syntax)
+[TOP](#copy)
 
 ### TIMER_REMOVE
 
 
 
-[TOP](Command Syntax)
+[TOP](#copy)
 
 ### UDPBOOL
 
 
 
-[TOP](Command Syntax)
+[TOP](#copy)
 
 ### UDPLIST
 
 
 
-[TOP](Command Syntax)
+[TOP](#copy)
 
 ### XANIM
 
 
 
-[TOP](Command Syntax)
+[TOP](#copy)
