@@ -2,7 +2,7 @@
 
 
 ### Rez a prop by menu
-For PROP line syntax look [HERE](Command Syntaxs#prop).
+For PROP line syntax look [HERE](Command-Syntax#prop).
 
 ### Rez a prop when selecting a pose from menu
 
