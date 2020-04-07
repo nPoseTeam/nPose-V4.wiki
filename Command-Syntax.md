@@ -14,13 +14,13 @@ All commands syntax are covered in this documenunt.
 | [MACRO](NC-Contents#macro)    | `MACRO\|macroName=macroValue[\|macroName=macroValue[\|...]]` |
 | [MENUPROMPT](NC-Contents#menuprompt)    | `MENUPROMPT\|theText` |
 | [ON_ALL_EMPTY](NC-Contents#on_x)    | `ON_ALL_EMPTY\|csv seat#\|nPose command` |
-| [ON_ALL_FULL](NC-Contents#on_all_full)    | `ON_ALL_EMPTY\|csv seat#\|nPose command` |
-| [ON_ALL_NOT_EMPTY](NC-Contents#on_all_not_empty)    | `ON_ALL_NOT_EMPTY\|csv seat#\|nPose command`                               |
-| [ON_ALL_NOT_FULL](NC-Contents#on_all_not_full)    |    `ON_ALL_NOT_FULL\|csv seat#\|nPose command`                            |
-| [ON_ENTER](NC-Contents#on_enter)    | `ON_ENTER\|csv seat#\|nPose command`                                |
-| [ON_EXIT](NC-Contents#on_exit)    |       `ON_EXIT\|csv seat#\|nPose command`                          |
-| [ON_LOST](NC-Contents#on_lost)    |   `ON_LOST\|csv seat#\|nPose command`                              |
-| [ON_NEW](NC-Contents#on_new)    |  `ON_NEW\|csv seat#\|nPose command`                               |
+| [ON_ALL_FULL](NC-Contents#on_x)    | `ON_ALL_EMPTY\|csv seat#\|nPose command` |
+| [ON_ALL_NOT_EMPTY](NC-Contents#on_x)    | `ON_ALL_NOT_EMPTY\|csv seat#\|nPose command`                               |
+| [ON_ALL_NOT_FULL](NC-Contents#on_x)    |    `ON_ALL_NOT_FULL\|csv seat#\|nPose command`                            |
+| [ON_ENTER](NC-Contents#on_x)    | `ON_ENTER\|csv seat#\|nPose command`                                |
+| [ON_EXIT](NC-Contents#on_x)    |       `ON_EXIT\|csv seat#\|nPose command`                          |
+| [ON_LOST](NC-Contents#on_x)    |   `ON_LOST\|csv seat#\|nPose command`                              |
+| [ON_NEW](NC-Contents#on_x)    |  `ON_NEW\|csv seat#\|nPose command`                               |
 | [ON_SIT](NC-Contents#on_sit)    |  `ON_SIT\|seat#\|nPose command`                               |
 | [ON_UNSIT](NC-Contents#on_unsit)     | `ON_UNSIT\|csv seat#\|nPose command`                                |
 | [OPTION](NC-Contents#option)    |  `OPTION\|optionName=optionValue[\|optionName=optionValue[\|...]]`                               |
