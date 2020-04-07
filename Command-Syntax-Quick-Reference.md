@@ -1,8 +1,6 @@
 ### Introduction
-All commands syntax are covered in this documenunt.
-
-
-
+All commands syntax are covered in this documenunt.    
+To see more details about a specific command, click the link in the Command column of the table.    
 
 |Command      | Syntax     |
 | ----------- | -----------|
