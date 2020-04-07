@@ -12,7 +12,7 @@
 
 * Reference
   * [[Setting Global Options]]
-  * [[Command Syntax]]
+  * [[Command Syntax Quick Reference]]
   * [[NC Contents]]
   * [[Placeholders]]
   * [[Utility Notecards]]
