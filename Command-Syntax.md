@@ -13,7 +13,7 @@ All commands syntax are covered in this documenunt.
 | [LINKMSG](NC-Contents#linkmsg)    |`LINKMSG\|arbNum\|message[\|%AVKEY%]`                                |
 | [MACRO](NC-Contents#macro)    | `MACRO\|macroName=macroValue[\|macroName=macroValue[\|...]]` |
 | [MENUPROMPT](NC-Contents#menuprompt)    | `MENUPROMPT\|theText` |
-| [ON_ALL_EMPTY](NC-Contents#on_all_empty)    | `ON_ALL_EMPTY\|csv seat#\|nPose command` |
+| [ON_ALL_EMPTY](NC-Contents#on_x)    | `ON_ALL_EMPTY\|csv seat#\|nPose command` |
 | [ON_ALL_FULL](NC-Contents#on_all_full)    | `ON_ALL_EMPTY\|csv seat#\|nPose command` |
 | [ON_ALL_NOT_EMPTY](NC-Contents#on_all_not_empty)    | `ON_ALL_NOT_EMPTY\|csv seat#\|nPose command`                               |
 | [ON_ALL_NOT_FULL](NC-Contents#on_all_not_full)    |    `ON_ALL_NOT_FULL\|csv seat#\|nPose command`                            |
