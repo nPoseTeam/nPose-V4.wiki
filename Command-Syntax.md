@@ -9,7 +9,7 @@ All commands syntax are covered in this documenunt.
 | [COPY](#copy)     |  `COPY\|item[\|item...]`      |
 | [DEF](#def)    |`DEF\|keyword\|seat#=setting[\|seat#=setting]`                                |
 | [DEFAULTCARD](#defaultcard)    |`DEFAULTCARD\|ncName`                                |
-| [DIE](#die)    |`Used with [PROP_DO](NC Contents#prop_do)'                                |
+| [DIE](#die)    |`Used with [PROP_DO](NC-Contents#prop_do)'                                |
 | [LINKMSG](#linkmsg)    |`LINKMSG\|arbNum\|message[\|%AVKEY%]`                                |
 | [MACRO](#macro)    | `MACRO\|macroName=macroValue[\|macroName=macroValue[\|...]]` |
 | [MENUPROMPT](#menuprompt)    | `MENUPROMPT\|theText` |
