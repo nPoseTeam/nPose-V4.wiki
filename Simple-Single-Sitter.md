@@ -11,7 +11,7 @@ Add the following scripts from the nPose V4.00 folder in your inventory:
 * nPose Slave V4.00
 
 Add the following notecards from the nPose V4.00 Utility Notecards folder in your inventory:   
-* [.init](nPose-Utility-Notecards/.init)
+* [.init](https://github.com/nPoseTeam/nPose-V4/blob/master/nPose%20Utility%20Notecards/.init)
 * SET:DEFAULTCARD
 * SET:Utilities:Admin:Adjust
 * SET:Utilities:Admin:PosDump
