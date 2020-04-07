@@ -35,6 +35,6 @@ All commands syntax are covered in this documenunt.
 | [TEMPATTACH](NC-Contents#tempattach)        |`[TEMP]ATTACH\|target[\|attachmentPoint[\|allowInsecureMessages[\|PermissionRequestTimeout[\|AttachTimeout]]]]`                                |
 | [TIMER](NC-Contents#timer)        |`TIMER\|[(string)timerName]\|(csv list)seconds\|command`                                |
 | [TIMER_REMOVE](NC-Contents#timer_remove)     |`TIMER_REMOVE[\|(csv list)Names]`                                |
-| [UDPBOOL](NC-Contents##udpbool-udplist)     |`UDPBOOL\|udpName=udpValue[\|udpName=udpValue[\|...]]`                                |
-| [UDPLIST](NC-Contents##udpbool-udplist)      |`UDPLIST\|udpName=udpValue[\|udpName=udpValue[\|...]]`                                |
+| [UDPBOOL](NC-Contents#udpbool-udplist)     |`UDPBOOL\|udpName=udpValue[\|udpName=udpValue[\|...]]`                                |
+| [UDPLIST](NC-Contents#udpbool-udplist)      |`UDPLIST\|udpName=udpValue[\|udpName=udpValue[\|...]]`                                |
 | [XANIM](NC-Contents#xanim)     |`XANIM\|seat#\|animationName\|<0,0,0>\|<0,0,0>[\|facial[\|seat name]]`                                |
