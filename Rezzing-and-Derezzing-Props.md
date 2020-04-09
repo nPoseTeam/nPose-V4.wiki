@@ -49,7 +49,7 @@ Have a look at [Button Permissions](Button-Permissions).  Button permissions in 
 * Edit the SET:DEFAULTCARD
 * Add the following line:    
     * `PROP{1}|1|propName|<positionVector>|<rotationVector>`
-    * Note the permissions for the key word PROP is set to seat 1, meaning that this PROP line will not be processed unless someone has entered in seat 1.  All other PROP lines will be processed based upon their permissions.
+    * _**NOTE:  the permissions for the key word PROP is set to seat 1, meaning that this PROP line will not be processed unless someone is sitting in seat 1 when this notecard is processed.  All other PROP lines will be processed based upon their permissions.**_
 
 Lines within a notecard are processed (based upon each lines' permissions) when nPose is told to read this notecard (when the menu button is clicked to run this notecard).
 
@@ -60,7 +60,7 @@ For nPose to act this way it needs a plugin that will remember the commands.  Th
 * Locate the plugin 'nPose SAT-NOTSAT Plugin V4.00' and add this plugin to the nPose object.    
 * Add another line to the SET:DEFAULTCARD and we will set this one up for seat 2.  Add the following line:
     * `ON_SIT{2}|2|PROP|propName|<positionVector>|<rotationVector>`
-    * NOTE: The SAT-NOTSAT plugin will recognize this key word (ON_SIT) and save the PROP line to use if a sitter enters seat 2.
+    * _**NOTE: The SAT-NOTSAT plugin will recognize this key word (ON_SIT) and save the PROP line to use if a sitter enters seat 2.**_
 * Save and close the notecard.
 
 Give it a try.
