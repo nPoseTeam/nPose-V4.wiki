@@ -6,7 +6,7 @@
   * [[Simple Single Sitter]]
     * [[Adding Couples Sitters]]
     * [[Adding Multiple Singles]]
-    * [[Adding Props]]
+    * [[Rezzing and Derezzing Props]]
   * [[Adjusting Poses]]
   * [Starter Videos (outdated)](http://docs.npose.org/en/latest/getting-started.html)
 
