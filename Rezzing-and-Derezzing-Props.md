@@ -54,7 +54,16 @@ Have a look at [Button Permissions](Button-Permissions).  Button permissions in 
 Lines within a notecard are processed (based upon each lines' permissions) when nPose is told to read this notecard (when the menu button is clicked to run this notecard).
 
 ### Have nPose process all the PROP lines but hold off on running each of the prop lines until specific seat is filled
-The difference here from the above example is that above, nPose would only look at these lines when the notecard is read.  If no sitter at that time in a specific seat, then the command is forgotten.  Here the lines are going to be read but not forgotten and each line will run only if some AV comes along and sits in that seat.  nPose does not forget the lines when they are read, rather nPose saves them for execution when a sitter enters a specific seat.
+The difference here from the above example is that above nPose would only look at these lines when the notecard is read.  If no sitter at that time is present in a specific seat, then the command is forgotten.  Here the lines are going to be read but not forgotten and each line will run only if some AV comes along and sits in that seat.  nPose does not forget the lines when they are read, rather nPose saves them for execution when a sitter enters a specific seat.
+
+For nPose to act this way it needs a plugin that will remember the commands.  That plugin is named SAT-NOTSAT.    
+* Locate the plugin 'nPose SAT-NOTSAT Plugin V4.00' and add this plugin to the nPose object.    
+* Add another line to the SET:DEFAULTCARD and we will set this one up for seat 2.  Add the following line:
+    * `ON_SIT{2}|2|PROP|propName|<positionVector>|<rotationVector>`
+    * NOTE: The SAT-NOTSAT plugin will recognize this key word (ON_SIT) and save the PROP line to use if a sitter enters seat 2.
+* Save and close the notecard.
+
+Give it a try.
 
 
 
