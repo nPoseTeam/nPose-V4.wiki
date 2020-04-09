@@ -12,16 +12,16 @@ Add the following scripts from the nPose V4.00 folder in your inventory:
 
 Add the following notecards from the nPose V4.00 Utility Notecards folder in your inventory:   
 * [.init](https://github.com/nPoseTeam/nPose-V4/blob/master/nPose%20Utility%20Notecards/.init)
-* SET:DEFAULTCARD
-* SET:Utilities:Admin:Adjust
-* SET:Utilities:Admin:PosDump
-* SET:Utilities:Admin:StopAdjust
-* SET:Utilities:Admin:Unsit
-* SET:Utilities:Admin{owner}
-* SET:Utilities:ChangeSeat{seated}
-* SET:Utilities:Offsets{seated}
-* SET:Utilities:Swap1-2{1~2}
-* SET:Utilities:Sync
+* [SET:DEFAULTCARD](https://github.com/nPoseTeam/nPose-V4/blob/master/nPose%20Utility%20Notecards/SET:DEFAULTCARD)
+* [SET:Utilities:Admin:Adjust](https://github.com/nPoseTeam/nPose-V4/blob/master/nPose%20Utility%20Notecards/SET:Utilities:Admin:Adjust)
+* [SET:Utilities:Admin:PosDump](https://github.com/nPoseTeam/nPose-V4/blob/master/nPose%20Utility%20Notecards/SET:Utilities:Admin:PosDump)
+* [SET:Utilities:Admin:StopAdjust](https://github.com/nPoseTeam/nPose-V4/blob/master/nPose%20Utility%20Notecards/SET:Utilities:Admin:StopAdjust)
+* [SET:Utilities:Admin:Unsit](https://github.com/nPoseTeam/nPose-V4/blob/master/nPose%20Utility%20Notecards/SET:Utilities:Admin:Unsit)
+* [SET:Utilities:Admin{owner}](https://github.com/nPoseTeam/nPose-V4/blob/master/nPose%20Utility%20Notecards/SET:Utilities:Admin{owner})
+* [SET:Utilities:ChangeSeat{seated}](https://github.com/nPoseTeam/nPose-V4/blob/master/nPose%20Utility%20Notecards/SET:Utilities:ChangeSeat{seated})
+* [SET:Utilities:Offsets{seated}](https://github.com/nPoseTeam/nPose-V4/blob/master/nPose%20Utility%20Notecards/SET:Utilities:Offsets{seated})
+* [SET:Utilities:Swap1-2{1~2}](https://github.com/nPoseTeam/nPose-V4/blob/master/nPose%20Utility%20Notecards/[SET:Utilities:Swap1-2{1~2})
+* [SET:Utilities:Sync](https://github.com/nPoseTeam/nPose-V4/blob/master/nPose%20Utility%20Notecards/SET:Utilities:Sync)
 
 Click the .init link above to see the lines that need to be inside this notecard.  Make sure all lines are added to your .init notecard in contents of the object.
 
