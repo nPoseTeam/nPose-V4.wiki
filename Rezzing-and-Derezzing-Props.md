@@ -14,9 +14,25 @@ _**Locate `nPose V4.00 PROP ~ boxed` and unpack it.  In this package find this s
 _**If you do not have this package you can find it inworld [Here](http://maps.secondlife.com/secondlife/Newt/131/197/60).**_
 
 ### Rez a prop by menu
+All we need to do to rez this prop are as follows:    
+* When the prop plugin has been added to the prop, take this prop back into your inventory.
+* Add this prop to the Object from your inventory.
+* Make a notecard in your inventory and name it SET:Rez Prop.
+* In the contents of this new notecard add the following line:
+    * `PROP|propName|<0,0,1>|<0,0,0>`
+* Save and close this notecard.
+* Add it to your nPose object.    
+
 For PROP line syntax look [HERE](NC-Contents#prop).
+
+You should now be able to click for menu and see the menu button "Rez Prop" and it should rez your prop as expected.
+
+### Adjusting the prop to where you want it to be
+Adjusting the prop is easy.  Simply edit that prop and move it into position.
+The prop will report a line in local for you to copy and replace in the notecard for permanent usage.
+
+### Make a prop die
 
 ### Rez a prop when selecting a pose from menu
 
 
-### Make a prop die
