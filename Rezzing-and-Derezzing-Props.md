@@ -32,6 +32,13 @@ Adjusting the prop is easy.  Simply edit that prop and move it into position.
 The prop will report a line in local for you to copy and replace in the notecard for permanent usage.
 
 ### Make a prop die
+* Make another notecard in your inventory and name it SET:Prop Die.    
+* Edit the new notecard and add the following line:    
+    * `PROP_DO|*|*||DIE`    
+    * See usage for PROP_DO [Here](https://github.com/nPoseTeam/nPose-V4/wiki/NC-Contents#prop_do).    
+* Save and close the notecard.    
+* Add it to the nPose object.    
+* Now test the Prop Die menu button.
 
 ### Rez a prop when selecting a pose from menu
 
