@@ -45,6 +45,7 @@ To rez a prop when selecting a pose is as easy as adding the PROP line inside th
 
 ### Rez a prop only when a sitter is in a specific seat number when the notecard is processed
 This is a little advanced but not difficult to understand.    
+* _**Please note this is probably not something that anyone would use in a practical application.  It is only an example which can be used in other notecards besides the DEFAULTCARD.**_    
 Have a look at [Button Permissions](Button-Permissions).  Button permissions in that context are for menu buttons, however new in V4.00, we have the ability to use these permissions inside a notecard for every key word we use.  We can restrict that PROP line from running unless the new sitter is seated in a specific seat.  To do this follow this example:    
 * Edit the SET:DEFAULTCARD
 * Add the following line:    
