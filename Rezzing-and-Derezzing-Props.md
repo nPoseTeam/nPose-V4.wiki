@@ -43,7 +43,7 @@ The prop will report a line in local for you to copy and replace in the notecard
 ### Rez a prop when selecting a pose from menu
 To rez a prop when selecting a pose is as easy as adding the PROP line inside the pose card which has the XANIM line(s) inside.  nPose will rez the prop and animate the sitter(s).
 
-### Rez a prop when a sitter enters a specific seat number
+### Rez a prop only when a sitter is in a specific seat number when the notecard is processed
 This is a little advanced but not difficult to understand.    
 Have a look at [Button Permissions](Button-Permissions).  Button permissions in that context are for menu buttons, however new in V4.00, we have the ability to use these permissions inside a notecard for every key word we use.  We can restrict that PROP line from running unless the new sitter is seated in a specific seat.  To do this follow this example:    
 * Edit the SET:DEFAULTCARD
@@ -52,4 +52,9 @@ Have a look at [Button Permissions](Button-Permissions).  Button permissions in 
     * Note the permissions for the key word PROP is set to seat 1, meaning that this PROP line will not be processed unless someone has entered in seat 1.  All other PROP lines will be processed based upon their permissions.
 
 Lines within a notecard are processed (based upon each lines' permissions) when nPose is told to read this notecard (when the menu button is clicked to run this notecard).
+
+### Have nPose process all the PROP lines but hold off on running each of the prop lines until specific seat is filled
+The difference here from the above example is that above, nPose would only look at these lines when the notecard is read.  If no sitter at that time in a specific seat, then the command is forgotten.  Here the lines are going to be read but not forgotten and each line will run only if some AV comes along and sits in that seat.  nPose does not forget the lines when they are read, rather nPose saves them for execution when a sitter enters a specific seat.
+
+
 
