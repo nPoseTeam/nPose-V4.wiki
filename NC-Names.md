@@ -60,4 +60,4 @@ Note: Please keep in mind that some UFT chars are using up to 4 Bytes and the am
 
 #### Macros
 
-Macros have to be enclosed by `/@` and `@/`. Whenever the menu is created, the macro gets recursively parsed. It can be used inside Button Names and Permissions (and the MENUPROMP and some Menu plugins). If used inside a Button Name it becomes part of it. The value of a macro has to be defined using the [MACRO](NC-Contents#macro) command.
+Macros have to be enclosed by `/@` and `@/`. Whenever the menu is created, the macro gets recursively parsed. It can be used inside Button Names and Permissions (and the MENUPROMP and some Menu plugins). If used inside a Button Name it becomes part of the name. The value of a macro has to be defined using the [MACRO](NC-Contents#macro) command.
