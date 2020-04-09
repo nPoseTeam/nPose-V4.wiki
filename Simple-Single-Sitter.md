@@ -50,6 +50,8 @@ Stand from the object and follow the instructions below:
 
 It is possible that the position of our Avatar is correct but not likely.  The following notes will tell you how to adjust the position and rotation of the seated Avatar:
 
+* In the nPose V4.00 folder you should find "nPose Adjuster (animesh FemaleMale, LI=35) V0.14".    
+* Add the adjuster to the contents of the nPose object.
 * Click the nPose object for menu.
 * Select "Utilities" from the menu which appears on your viewer screen.
 * Select "Admin" from the menu which appears next on your viewer screen.
