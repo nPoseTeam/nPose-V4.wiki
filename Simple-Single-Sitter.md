@@ -23,6 +23,8 @@ Add the following notecards from the nPose V4.00 Utility Notecards folder in you
 * SET:Utilities:Swap1-2{1~2}
 * SET:Utilities:Sync
 
+Click the .init link above to see the lines that need to be inside this notecard.  Make sure all lines are added to your .init notecard in contents of the object.
+
 Pick a single animation from your inventory to be used to animate a sitter and add it to the contents of the object.  For the purpose of this document, I will use the animation named "meditation".  If you don't have this animation, any that you have in your inventory will work.
 
 One more item is needed to complete the nPose object and allow an Avatar to sit and use "meditate".  Open the SET:DEFAULTCARD notecard and add a line to tell nPose which animation and where to position our Avatar.
