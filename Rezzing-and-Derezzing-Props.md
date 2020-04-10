@@ -69,6 +69,7 @@ Give it a try.
 ### Temp Attach props
 Temp attach props use the exact same PROP plugin as all the above.  There are a few steps required to set up temp attach objects before they are ready for use.  Temp attach objects can be set up to attach to any of the locations available on any Avatar.    
 * Select the object you wish to use for temp attach in your inventory.    
+    * _**NOTE:  If you wish to have others use this temp attach, the next owner permissions must be full perm or the temp attach will fail.**_    
 * Decide which of the attach points you wish to use when attaching this object.
 * From your inventory rt click and the object and select 'Attach To' or 'Attach To HUD'.    
 * Select the attach point you've decided to use and attach the object.    
@@ -77,7 +78,20 @@ Temp attach props use the exact same PROP plugin as all the above.  There are a 
 * Add the nPose Prop Plugin V4.00 to contents of the temp attach object.    
 * Detach from self.    
 * Add the temp attach object to the contents of the nPose object.    
-    * Now the temp attach object is ready for use.  The temp attach object will remember this adjustment for us and use it when attached to this point.    
+    * Now the temp attach object is ready for use.  The temp attach object will remember this adjustment for us and use it when attached to this point.  The only thing left now is to set up instructions for nPose to follow.    
+* Create a notecard in your inventory and name it SET:Attach.    
+* Edit the card and add a PROP line to rez the temp attach object.  The object needs to be rezzed to complete the temp attach.    
+    * `PROP|tempAttachObjectName|<0,0,1>|<0,0,0>`
+* Look [here](http://wiki.secondlife.com/wiki/Internal_Animations) to find the number for the attach point you've selected to use.     
+* Use [PROP_DO](https://github.com/nPoseTeam/nPose-V4/wiki/NC-Contents#prop_do) and concatenate [Temp Attach](https://github.com/nPoseTeam/nPose-V4/wiki/NC-Contents#tempattach) to create the following line to tell the temp attach object to do it's thing.    
+    * `PROP_DO|tempAttachObjectName|||TEMPATTACH|%AVKEY%|attachPointNumber`    
+* Save and close the notecard.    
+* Add it to the nPose object.    
+This should be everything you need to have nPose temp attach this object.  Give it a try.    
+
+### Detaching the temp attach object
+Detaching is exactly like making props die.  Use the PROP_DO as we did above.  If you'd like to call it by name, do the following:    
+    * `PROP_DO|tempAttachObjectName|*||DIE`    
 
 
 
