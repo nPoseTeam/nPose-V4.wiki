@@ -35,4 +35,5 @@ We can then add a second notecard by the name of SET:Stories and add the followi
   XANIM{4}|4|npose-storyteller|<0.70354, -0.71104, 0.80000>|<0.00001, 0.00000, 135.00040>|
 ```
 
-We can have multiple menu choices by adding more notecards.  Every sitter can then pick the pose they want to use without bothering any other sitters.
+We can have multiple menu choices by adding more notecards.  Every sitter can then pick the pose they want to use without bothering any other sitters.    
+To continue on, have a look at [PROPS](https://github.com/nPoseTeam/nPose-V4/wiki/Rezzing-and-Derezzing-Props).
