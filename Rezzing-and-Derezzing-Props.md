@@ -66,5 +66,18 @@ For nPose to act this way it needs a plugin that will remember the commands.  Th
 
 Give it a try.
 
+### Temp Attach props
+Temp attach props use the exact same PROP plugin as all the above.  There are a few steps required to set up temp attach objects before they are ready for use.  Temp attach objects can be set up to attach to any of the locations available on any Avatar.    
+* Select the object you wish to use for temp attach in your inventory.    
+* Decide which of the attach points you wish to use when attaching this object.
+* From your inventory rt click and the object and select 'Attach To' or 'Attach To HUD'.    
+* Select the attach point you've decided to use and attach the object.    
+* Rt click the object in inventory and select 'Edit'.   
+* Adjust the temp attach object to the position that looks good while attached.    
+* Add the nPose Prop Plugin V4.00 to contents of the temp attach object.    
+* Detach from self.    
+* Add the temp attach object to the contents of the nPose object.    
+    * Now the temp attach object is ready for use.  The temp attach object will remember this adjustment for us and use it when attached to this point.    
+
 
 
