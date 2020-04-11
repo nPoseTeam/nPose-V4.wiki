@@ -115,12 +115,14 @@ __To use facial animations you need the `nPose Facial/Layering Plugin`.__
 Facial animations can be any of the internal animations found here: http://wiki.secondlife.com/wiki/Internal_Animations Call them by name. Multiple facials can be called by separating them with the tilde "~".
 
 #### Couples or groups of seats:
+See _**How-To**_ using Couples setup [HERE](https://github.com/nPoseTeam/nPose-V4/wiki/Adding-Couples-Sitters).
 
 In any one notecard, any number of `XANIM` lines are allowed up to the total number of seats created by the `SEAT_INIT`.  This offers the option of changing a group of seat information, such as a couple.
 
 * _**NOTE: It has been found that unless a full set of seats information is not given in the DEFAULTCARD to completely populate the seats information with `XANIM` lines, nPose will not respond to a new sitter in unpopulated seats correctly (or not at all).**_
 
-#### Singles sitters within a group of sitters:
+#### Singles sitters within a group of sitters:    
+See _**How-To**_ using Multiple Singles setup [HERE](https://github.com/nPoseTeam/nPose-V4/wiki/Adding-Multiple-Singles).
 
 The process of allowing each sitter to select a pose (SCHMO action replacement) goes like this:
 
@@ -143,7 +145,8 @@ Look [here](https://github.com/nPoseTeam/nPose-V4/blob/master/nPose%20Utility%20
 
 [TOP](NC-Contents)
 
-### PROP
+### PROP    
+See _**How-To**_ using PROP setup [HERE](https://github.com/nPoseTeam/nPose-V4/wiki/Rezzing-and-Derezzing-Props).
 
 **This command works only if you use the [prop script](https://github.com/nPoseTeam/nPose-Prop-Plugin) V1.00 or newer.**  
 The syntax is as follows:
@@ -183,15 +186,15 @@ The syntax is as follows:
 
 ### PROP_DO
 
-There is a significant change in the way nPose rezzes and communicates with props (all things rezzed).  There is one script that handles rezzing and communications (both sending and receiving), thus the prop plugin must be added in with the main scripts (for rezzing and sending/receiving data) and in the contents of all things rezzed (props, temp attach items, click to temp attach items, and attach items).  This is everything except the Admin HUD and the Adjusters.
+There is a significant change in the way nPose rezzes and communicates with props (all things rezzed).  There is one script (`nPose Prop Plugin V4.00`) that handles rezzing and communications (both sending and receiving), thus the prop plugin must be added in with the main scripts (for rezzing and sending/receiving data) and in the contents of all things rezzed (props, temp attach items, click to temp attach items, and attach items).  This is everything except the Admin HUD and the Adjusters.
 
 The `PROP_DO` command is used in all notecards when it is vital to send commands and such to props from the main build.
 
 The syntax is as follows:
 
-- `PROP_DO|propname|csv propGroup|propNameSpace|nPose command`
+- `PROP_DO|propName|csv propGroup|propNameSpace|nPose command`
 
-The propNameSpace will most likely always be blank.
+The propNameSpace will most likely always be blank.  PROP_DO supports the "`*`" wildcard for "`ALL`" in both the propName and in the csv propGroup.    
 
 An example of how to make all props die:
 
@@ -209,7 +212,8 @@ The DIE command works on all props including attach and temp attach.  Use it in 
 
 
 
-### TEMPATTACH
+### TEMPATTACH    
+See _**How-To**_ using TEMPATTACH setup [HERE](https://github.com/nPoseTeam/nPose-V4/wiki/Rezzing-and-Derezzing-Props#Temp-Attach-props).
 
 Temp attach is now handled via the prop plugin, thus add the prop plugin to all temp attach items.  Also use with PROP_DO.
 
@@ -233,7 +237,7 @@ The syntax is as follows:
       PermissionRequestTimeout: float, seconds, default=60; If set to 0: no timeout -> the prop will not die
       AttachTimeout: float, seconds, default=5; (From the LSL wiki: The attach step is not guaranteed to succeed) If set to 0: no timeout -> the prop will not die
       
-      _**NOTE:  The optional settings work just fine with their default settings and in almost all cases can be ignored.**_
+      _**_NOTE:  The optional settings work just fine with their default settings and in almost all cases can be ignored._**_
 
   For example, use the following line to temp attach a sword to the right hand:
 
@@ -311,15 +315,14 @@ Try hard to avoid this command (it is evil), use the [TIMER](#timer) command ins
 
 ### ON_SIT
 
-**You need nPose V3.10 or higher for this to work**  
-**You need the [nPose SAT-NOTSAT Plugin](https://github.com/nPoseTeam/nPose-SAT-NOTSAT-Plugin) V3.10 or higher for this to work**
+**You need nPose V4.00 or higher for this to work**  
 
 The syntax is as follow:
 
 * `ON_SIT|seatNumber|command`
 
 Example:
-`ON_SIT|1|PROP|propName|<0,0,0>|<0,0,0>` rezzes the prop propName if someone sits on a particular seat.
+`ON_SIT|1|PROP|propName|<0,0,0>|<0,0,0>` rezzes the prop propName if someone sits on this particular seat.
 
 _Note: This works like the old SATMSG but has an improved, more flexible syntax._  
 
@@ -327,24 +330,22 @@ _Note: This works like the old SATMSG but has an improved, more flexible syntax.
 
 ### ON_UNSIT
 
-**You need nPose V3.10 or higher for this to work**  
-**You need the [nPose SAT-NOTSAT Plugin](https://github.com/nPoseTeam/nPose-SAT-NOTSAT-Plugin) V3.10 or higher for this to work**
+**You need nPose V4.00 or higher for this to work**  
 
 The syntax is as follow:
 
 * `ON_UNSIT|seatNumber|command`
 
 Example:
-`ON_UNSIT|1|PROPDIE` removes all props if someone leaves a particular seat.
+`ON_UNSIT|1|PROP_DO|*|*||DIE` removes all props if someone leaves this particular seat.
 
-_Note: This works like the old NOTSATMSG but has an improved, more flexible syntax._  
+_Note: This works like the old NOTSATMSG but has been improved for internal use and more flexible syntax._  
 
 [TOP](NC-Contents)
 
 ### TIMER
 
-**You need nPose V3.10 or higher for this to work**  
-**You need the [nPose SAT-NOTSAT Plugin](https://github.com/nPoseTeam/nPose-SAT-NOTSAT-Plugin) V3.10 or higher for this to work**
+**You need nPose V4.00 or higher for this to work**  
 
 The syntax is as follow:  
 
@@ -366,8 +367,7 @@ Triggers at a random time between 5 and 10 minutes. Triggers also after 5 minute
 
 ### TIMER_REMOVE
 
-**You need nPose V3.10 or higher for this to work**  
-**You need the [nPose SAT-NOTSAT Plugin](https://github.com/nPoseTeam/nPose-SAT-NOTSAT-Plugin) V3.10 or higher for this to work**
+**You need nPose V4.00 or higher for this to work**  
 
 The syntax is as follow:
 
@@ -450,7 +450,8 @@ Use this command to define the default notecard. If it is set inside the .init n
 
 [TOP](NC-Contents)
 
-### OPTION
+### OPTION    
+Go [HERE](https://github.com/nPoseTeam/nPose-V4/wiki/Setting-Global-Options) for a list of the options available to use.
 
 The syntax is as follows:
 
@@ -467,9 +468,9 @@ The syntax is as follows:
 
 * `DOCARD|cardName`
 
-Loads and executes a notecard after the current card is finished.
+Loads and executes the contents of a notecard after the current card is finished.
 
-Example: `DOCARD|SET:sit1`
+Example: `DOCARD|SET:sit1` or `DOCARD|thisCard`.  Meaning nPose will run any card, even if that card does not have a menu button.
 
 [TOP](NC-Contents)
 
