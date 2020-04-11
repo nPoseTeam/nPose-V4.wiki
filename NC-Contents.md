@@ -138,7 +138,8 @@ The syntax is as follows:
 
 The `SEAT_INIT` is a required command if this build will have sitters.  The only purpose of this command is to create a place in memory to hold information nPose needs to animate a seated Avatar.  
  
-The best place for `SEAT_INIT` line is inside the .init notecard.  It can go inside other notecards but unless for some reason the number of seats needed for this build changes, use the .init notecard.
+The best place for `SEAT_INIT` line is inside the .init notecard.  It can go inside other notecards but unless for some reason the number of seats needed for this build changes, use the .init notecard.    
+Look [here](https://github.com/nPoseTeam/nPose-V4/blob/master/nPose%20Utility%20Notecards/.init) for the minimum required lines in the .init notecard.    
 
 [TOP](NC-Contents)
 
