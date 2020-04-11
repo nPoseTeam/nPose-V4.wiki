@@ -22,7 +22,7 @@ UDP within this list will not be registered.
 | group           | built-in                                   |
 | seated          | built-in                                   |
 | #.empty         | built-in.  test if a seat# is empty        |
-| MS#             | built-in.  test if a seat# has Male Sitter |
+| MS#             | built-in.  test if a seat# has Male Sitter (ie MS1, MS2, ETC) |
 | occupied        | internal use                               |
 | ownseat         | internal use                               |
 | @*              | used for macros                            |
