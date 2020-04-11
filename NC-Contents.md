@@ -96,31 +96,23 @@ Looking at the overall picture of what is happening, `XANIM` lines cannot create
 
 The syntax is as follows:
 
-* `XANIM|seat#|animationName|<0,0,0>|<0,0,0>[|facial[|seat name]]`
+* `XANIM|seat#|animationName|<0,0,0>|<0,0,0>[|facial]`
 
-The syntax is written this way because there are 5 required elements (keyword,seat#, animation, position vector, and and rotation vector) and the other elements are optional, however they must remain in this order.
+The syntax is written this way because there are 5 required elements (keyword,seat#, animation, position vector, and and rotation vector) and the other element (facial) is optional.    
+In previous versions of nPose we were able to supply one other optional bit of data which was the `seat name`.  If you wish to change the seat names which are used in the Change Seats sub menu, use the [DEF](NC-Contents#def) command.
 
 The position vector is an offset to either the root prim or the prim that the slave script is located in, depending on [Global Setting adjustRefRoot](Setting Global Options).
 
-Similar to the notecard names, the core is expecting to see an data separator.  In the menu names the separator is the colon (`:`) but inside the notecard the separator is the vertical bar.  The information we need to give the core within a line beginning with the key word XANIM consists of the following:
+Similar to the notecard names, the core is expecting to see an data separator.  In the menu names the separator is the colon (`:`) but inside the notecard the separator is the vertical bar (`|`).  The information we need to give the core within a line beginning with the key word XANIM consists of the following:
 
-* Key word(vertical bar) seat# (vertical bar) animation name exactly (vertical bar) position vector (vertical bar) rotation vector (vertical bar) optional any facials we want to run (vertical bar) optional seat name.
+* Key word (vertical bar) seat# (vertical bar) animation name exactly (vertical bar) position vector (vertical bar) rotation vector (vertical bar) optional any facials we want to run (vertical bar) optional seat name.
 
 The animation name must match the name of the animation in the Contents tab of the edit window.  Copy/paste is the most reliable way to add the animation name.  The animation must also be in the contents of the prim.
 
 Vectors are written as follows <0.0,0.0,0.0>,  three numbers separated by a comma. <x offset, y offset, and z offset>.
 
-__To use facial animations you need the `nPose Facial/Layering Plugin`.__ Facial animations can be any of the internal animations found here: http://wiki.secondlife.com/wiki/Internal_Animations Call them by name. Multiple facials can be called by separating them with the tilde "~".  To add a facial expression without a seat name, simply add it after the rotation vector as follows:
-
-* `XANIM|seat#|animationName|<0,0,0>|<0,0,0>|facial`
-
-To add a seat name but no facial, the seat name is expected to follow facial expression in this line and must be written as follows:
-
-* `XANIM|seat#|animationName|<0,0,0>|<0,0,0>||seat name`
-
-_NOTE: The facials and seat names are optional. They do not have to be included for the rest to work._
-
-If the core sees only one line in the notecard, it will setup nPose to have only one seat and handle only one seated Avatar.  Any additional Avatars who attempt to sit will be booted off.  To allow for more seats and thus more Avatars to sit, add additional ANIM lines to the notecard with their own set of information.
+__To use facial animations you need the `nPose Facial/Layering Plugin`.__   
+Facial animations can be any of the internal animations found here: http://wiki.secondlife.com/wiki/Internal_Animations Call them by name. Multiple facials can be called by separating them with the tilde "~".
 
 ###### Couples or groups of seats:
 
