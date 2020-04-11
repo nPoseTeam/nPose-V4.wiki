@@ -31,7 +31,7 @@ Is interaly used by npose_unsit and npose_changeseat. You may want to use it, if
 
 `PLUGINMENU|npose_pickseat[|menuParams[|actionParam]]`
 
-`menuParams` is a comma separated list with can contain multiple parameters  
+`menuParams` is a comma separated list which can contain multiple parameters  
 
 | parameter number |                                                              |
 | ---------------- | ------------------------------------------------------------ |
@@ -66,7 +66,6 @@ Operators may be surrounded by spaces
 | `owner`    | matches the seat where the object owner is sitting           |
 | `group`    | matches the seats where avatars with the same active group as the object are sitting |
 | `occupied` | matches all occupied seats                                   |
-
 | `ownseat`                         | matches the seat the menu user is sitting
 | any integer                       | counts as a seatNumber |
 | any string that begins with a "@" | is a macro, which gets recursivly parsed |
