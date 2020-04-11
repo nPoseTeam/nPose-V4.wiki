@@ -101,7 +101,7 @@ The syntax is as follows:
 The syntax is written this way because there are 5 required elements (keyword,seat#, animation, position vector, and and rotation vector) and the other element (facial) is optional.    
 In previous versions of nPose we were able to supply one other optional bit of data which was the `seat name`.  If you wish to change the seat names which are used in the Change Seats sub menu, use the [DEF](NC-Contents#def) command.
 
-The position vector is an offset to either the root prim or the prim that the slave script is located in, depending on [Global Setting adjustRefRoot](Setting Global Options).
+The position vector is an offset to either the root prim or the prim that the slave script is located in, depending on [Global Setting adjustRefRoot](https://github.com/nPoseTeam/nPose-V4/wiki/Setting-Global-Options).
 
 Similar to the notecard names, the core is expecting to see an data separator.  In the menu names the separator is the colon (`:`) but inside the notecard the separator is the vertical bar (`|`).  The information we need to give the core within a line beginning with the key word XANIM consists of the following:
 
@@ -114,7 +114,7 @@ Vectors are written as follows <0.0,0.0,0.0>,  three numbers separated by a comm
 __To use facial animations you need the `nPose Facial/Layering Plugin`.__   
 Facial animations can be any of the internal animations found here: http://wiki.secondlife.com/wiki/Internal_Animations Call them by name. Multiple facials can be called by separating them with the tilde "~".
 
-###### Couples or groups of seats:
+#### Couples or groups of seats:
 
 In any one notecard, any number of `XANIM` lines are allowed up to the total number of seats created by the `SEAT_INIT`.  This offers the option of changing a group of seat information, such as a couple.
 
