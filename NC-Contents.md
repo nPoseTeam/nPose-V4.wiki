@@ -118,7 +118,9 @@ Facial animations can be any of the internal animations found here: http://wiki.
 
 In any one notecard, any number of `XANIM` lines are allowed up to the total number of seats created by the `SEAT_INIT`.  This offers the option of changing a group of seat information, such as a couple.
 
-###### Singles sitters within a group of sitters:
+* _**NOTE: It has been found that unless a full set of seats information is not given in the DEFAULTCARD to completely populate the seats information with `XANIM` lines, nPose will not respond to a new sitter in unpopulated seats correctly (or not at all).**_
+
+#### Singles sitters within a group of sitters:
 
 The process of allowing each sitter to select a pose (SCHMO action replacement) goes like this:
 
