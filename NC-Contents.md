@@ -96,9 +96,9 @@ Looking at the overall picture of what is happening, `XANIM` lines cannot create
 
 The syntax is as follows:
 
-* `XANIM|seat#|animationName|<0,0,0>|<0,0,0>[|facial]`
+* `XANIM|seat#|csvlist animationName|<0,0,0>|<0,0,0>[|facial]`
 
-The syntax is written this way because there are 5 required elements (keyword,seat#, animation, position vector, and and rotation vector) and the other element (facial) is optional.    
+The syntax is written this way because there are 5 required elements (keyword,seat#, animationList, position vector, and and rotation vector) and the other element (facial) is optional.  The list of animations allows us to add bento animations to be run with the normal Avatar animation.    
 In previous versions of nPose we were able to supply one other optional bit of data which was the `seat name`.  If you wish to change the seat names which are used in the Change Seats sub menu, use the [DEF](NC-Contents#def) command.
 
 The position vector is an offset to either the root prim or the prim that the slave script is located in, depending on [Global Setting adjustRefRoot](https://github.com/nPoseTeam/nPose-V4/wiki/Setting-Global-Options).
@@ -109,7 +109,7 @@ Similar to the notecard names, the core is expecting to see an data separator.  
 
 The animation name must match the name of the animation in the Contents tab of the edit window.  Copy/paste is the most reliable way to add the animation name.  The animation must also be in the contents of the prim.
 
-Vectors are written as follows <0.0,0.0,0.0>,  three numbers separated by a comma. <x offset, y offset, and z offset>.
+Vectors are written as follows <0.0, 0.0, 0.0>,  three numbers separated by a comma. <x offset, y offset, and z offset>.
 
 __To use facial animations you need the `nPose Facial/Layering Plugin`.__   
 Facial animations can be any of the internal animations found here: http://wiki.secondlife.com/wiki/Internal_Animations Call them by name. Multiple facials can be called by separating them with the tilde "~".
