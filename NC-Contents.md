@@ -146,7 +146,7 @@ Look [here](https://github.com/nPoseTeam/nPose-V4/blob/master/nPose%20Utility%20
 [TOP](NC-Contents)
 
 ### PROP    
-See _**How-To**_ using PROP setup [HERE](https://github.com/nPoseTeam/nPose-V4/wiki/Rezzing-and-Derezzing-Props).
+See _**How-To**_ using PROP setup [Rezzing and Derezzing Props](https://github.com/nPoseTeam/nPose-V4/wiki/Rezzing-and-Derezzing-Props).
 
 **This command works only if you use the [prop script](https://github.com/nPoseTeam/nPose-Prop-Plugin) V1.00 or newer.**  
 The syntax is as follows:
