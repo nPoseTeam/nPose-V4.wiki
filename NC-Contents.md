@@ -6,9 +6,9 @@ There are several key words that nPose is looking for when processing lines with
 
 | command                         | required nPose Version |
 | ------------------------------- | ---------------------- |
-| ~~[ANIM](#anim)~~               | 0.xx - ∞               |
-| ~~[SCHMO](#schmo-and-schmoe)~~  | 2.00 - ∞               |
-| ~~[SCHMOE](#schmo-and-schmoe)~~ | 2.00 - ∞               |
+| ~~[ANIM](#anim)~~               | 0.xx - V3.10           |
+| ~~[SCHMO](#schmo-and-schmoe)~~  | 2.00 - V3.10           |
+| ~~[SCHMOE](#schmo-and-schmoe)~~ | 2.00 - V3.10           |
 | [SEAT_INIT](#seat_init)         | 4.00 - ∞               |
 | [XANIM](#xanim)                 | 4.00 - ∞               |
 
@@ -78,13 +78,15 @@ _NOTE:  FOR NOTES OR ANNOTATIONS WITHIN THE NOTECARD, BEST PRACTICE IS TO BEGIN 
 
 ### ~~ANIM~~
 
+**_NOTE:  `ANIM` is no longer available for use in V4.  Instead use SEAT_INIT and XANIM._**   
+
 The major function of the `ANIM` line was to create the information about each seat in memory to animate each sitting Avatar.  New in V4.00 is a simple command to create an empty set of information for a given number of seat information(s).  See [SEAT_INIT](#seat_init) for usage.
 
 [TOP](NC-Contents)
 
 ### ~~SCHMO AND SCHMOE~~
 
-These functions are replaced by `XANIM`.
+These key words are not recognized in V4 and are replaced by `XANIM`.
 
 [TOP](NC-Contents)
 
