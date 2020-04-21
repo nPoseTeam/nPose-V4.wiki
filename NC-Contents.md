@@ -172,7 +172,7 @@ _**NOTE: For nPose control of props, props must have the prop plugin within thei
 
 **This command works only if you use the [prop script](https://github.com/nPoseTeam/nPose-Prop-Plugin) V1.00.**  
 
-**This command has been depreciated with the release of nPose V4.00.**  
+**This command has been removed with the release of nPose V4.00.  See [DIE](#die) instead.**  
 
 [TOP](NC-Contents)
 
