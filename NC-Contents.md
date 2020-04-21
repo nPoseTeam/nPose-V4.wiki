@@ -6,9 +6,9 @@ There are several key words that nPose is looking for when processing lines with
 
 | command                         | required nPose Version |
 | ------------------------------- | ---------------------- |
-| ~~[ANIM](#anim)~~               | 0.xx - V3.10           |
-| ~~[SCHMO](#schmo-and-schmoe)~~  | 2.00 - V3.10           |
-| ~~[SCHMOE](#schmo-and-schmoe)~~ | 2.00 - V3.10           |
+| ~~[ANIM](#anim)~~               | 0.xx - 3.10            |
+| ~~[SCHMO](#schmo-and-schmoe)~~  | 2.00 - 3.10            |
+| ~~[SCHMOE](#schmo-and-schmoe)~~ | 2.00 - 3.10            |
 | [SEAT_INIT](#seat_init)         | 4.00 - ∞               |
 | [XANIM](#xanim)                 | 4.00 - ∞               |
 
