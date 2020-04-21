@@ -66,10 +66,16 @@ Like the above option, quietAdjusters option is one of those options I think is 
 
 ### enableEvents:
 
+This OPTION enables event handling in the SAT-NOTSAT plugin when set =1.
+Currently there is only one event that can be used.  When enabled, a link message is sent out using -700 arb number.  This number can be used in an external script to do some custom function.  I will trigger an output of seat number and sitter key when [ON_ENTER](https://github.com/nPoseTeam/nPose-V4/wiki/NC-Contents#on_x) (a sitter enters a specified seat) is used.
+
 ### dialogTimeout:
+
+If a menu user is not sitting on the nPose Object, the Menu will timeout after the specified number of seconds.  This can be used with OPTION 2default=1 which will automatically run the DEFAULTCARD and issue a DIE command to all group 0 props.  This is a really nice option for rezzing demo objects to show items in a shop.
 
 ### dialogBackward:
 
+The dialogBackward OPTION enables a back button in multi-page menus.    
 
 ### seatAssignList:
 
