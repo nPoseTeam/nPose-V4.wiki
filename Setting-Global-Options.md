@@ -4,8 +4,8 @@ There are some options to set up how nPose will react in certain situations.  Th
 | ----------------------------------- | ---------------------- | ---------------- | ------- | ------------------------------------------------------------ |
 | [2default](#2default)               | 0.xx? - ∞              | bool: 0/1        | 0       | Change to default pose when all sitters stand or menu times out |
 | [adjustRefRoot](#adjustrefroot)     | 3.00 - ∞               | bool: 0/1        | 0       | Turn this on to reference adjusts to the root prim rather than the prim the slave script is in. |
-| autoLanguage                        | 3.10 - ∞               | bool: 0/1        | 1       | enables the automatic language selection. Disable it for language debugging purposes |
-| defaultLanguagePrefix               | 3.10 - ∞               | string           | SET     | for debugging purposes you may set it to a 2 letter language code |
+| [autoLanguage](https://github.com/nPoseTeam/nPose-V4/wiki/Multi-Language-Menu)                        | 3.10 - ∞               | bool: 0/1        | 1       | enables the automatic language selection. Disable it for language debugging purposes |
+| [defaultLanguagePrefix](https://github.com/nPoseTeam/nPose-V4/wiki/Multi-Language-Menu)               | 3.10 - ∞               | string           | SET     | for debugging purposes you may set it to a 2 letter language code |
 | [dialogBackward](#dialogbackward)   | 3.00 - ∞               | bool: 0/1        | 0       | enables a backward button inside a multi paged menu          |
 | [dialogTimeout](#dialogtimeout)     | 3.00 - ∞               | integer: seconds | 120     | If a menu user is not sitting on the nPose Object, the Menu will timeout after the specified number of seconds |
 | [enableEvents](#enableevents)       | 3.00 - ∞               | integer: Mask    | 0       | See script `nPose SAT-NOTSAT Plugin`                         |
