@@ -15,7 +15,7 @@ There are some options to set up how nPose will react in certain situations.  Th
 | [quietAdjusters](#quietadjusters)   | 3.00 - ∞               | bool: 0/1        | 0       | Turn this on to quiet new position reporting by the adjusters, and also adjuster reporting when clicked. PosDump will still report all positions/rotations. |
 | [seatAssignList](#seatassignlist)   | 3.10 - ∞               | list of CSV      | a       | with this list you can define which seat a new sitter gets   |
 | [useDisplayNames](#usedisplaynames) | 3.00 - ∞               | bool: 0/1        | 1       | Turn this on to see sitter's display name in ChangeSeats menu. |
-| onMenuForbiddenMessage              | 4.00 - ∞               | text             | blank   | (experimental) the message will be send to you via llRegionSayTo if you press a button that is no longer valid. Default: blank (no Message) |
+| [onMenuForbiddenMessage](#onMenuForbiddenMessage)              | 4.00 - ∞               | text             | blank   | (experimental) the message will be send to you via llRegionSayTo if you press a button that is no longer valid. Default: blank (no Message) |
 | onMenuForbiddenRemenu               | 4.00 - ∞               | bool: 0/1        | 1       | (experimental) remenu with a valid path as near as possible to your current selection.) |
 
 Syntax for Options:   
@@ -86,4 +86,12 @@ A comma separate list consisting of integer values (seat numbers) and one charac
 - `r` means random
 - any integer is a seat number
 
-If someone want to sit on a nPose object (without numbered seats), nPose descides on which seat the new sitter is placed. By default new sitters are placed on the free seat with the lowest seat number. If you set `seatAssignList=d` a new sitter will be placed on the free seat with the highest seat number. If you set `seatAssignList=r` a seat will be randomly choosen. You can also add more values to the list, for example `seatAssignList=1,5,r` which means: If seat 1 is free then place a new sitter on seat 1, if not then try seat 5. If seat 5 is also occupied then choose a ramdom seat.
+If someone want to sit on a nPose object (without numbered seats), nPose descides on which seat the new sitter is placed. By default new sitters are placed on the free seat with the lowest seat number. If you set `seatAssignList=d` a new sitter will be placed on the free seat with the highest seat number. If you set `seatAssignList=r` a seat will be randomly choosen. You can also add more values to the list, for example `seatAssignList=1,5,r` which means: If seat 1 is free then place a new sitter on seat 1, if not then try seat 5. If seat 5 is also occupied then choose a ramdom seat.    
+
+### onMenuForbiddenMessage    
+
+New in V4, nPose tries to let the menu user know if some other change in udpbool or change seats would otherwise not produce the existing menu another user currently has open.  They are given this message if [onMenuForbiddenRemenu](#onMenuForbiddenRemenu) has been turned on.    
+
+### onMenuForbiddenRemenu    
+
+New in V4, this option will try to sort out if any given menu goes out of scope or is invalid in a real time effort and tries to bring the menu use back to an up-to-date menu back to the menu where they were or as close as nPose can.  This option works hand in hand with [onMenuForbiddenMessage](#onMenuForbiddenMessage) providing some feedback to the menu user as to what happened when they clicked an out-of-date menu button.
