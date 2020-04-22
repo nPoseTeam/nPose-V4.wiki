@@ -16,7 +16,7 @@ There are some options to set up how nPose will react in certain situations.  Th
 | [seatAssignList](#seatassignlist)   | 3.10 - ∞               | list of CSV      | a       | with this list you can define which seat a new sitter gets   |
 | [useDisplayNames](#usedisplaynames) | 3.00 - ∞               | bool: 0/1        | 1       | Turn this on to see sitter's display name in ChangeSeats menu. |
 | [onMenuForbiddenMessage](#onMenuForbiddenMessage)              | 4.00 - ∞               | text             | blank   | (experimental) the message will be send to you via llRegionSayTo if you press a button that is no longer valid. Default: blank (no Message) |
-| onMenuForbiddenRemenu               | 4.00 - ∞               | bool: 0/1        | 1       | (experimental) remenu with a valid path as near as possible to your current selection.) |
+| [onMenuForbiddenRemenu](#onMenuForbiddenRemenu)               | 4.00 - ∞               | bool: 0/1        | 1       | (experimental) remenu with a valid path as near as possible to your current selection.) |
 
 Syntax for Options:   
 `OPTION|option=value[|option=value]`    
