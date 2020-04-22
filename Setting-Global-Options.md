@@ -90,8 +90,8 @@ If someone want to sit on a nPose object (without numbered seats), nPose descide
 
 ### onMenuForbiddenMessage    
 
-New in V4, nPose tries to let the menu user know if some other change in udpbool or change seats would otherwise not produce the existing menu another user currently has open.  They are given this message if [onMenuForbiddenRemenu](#onMenuForbiddenRemenu) has been turned on.    
+New in V4, nPose tries to let the menu user know if the menu button they clicked is in a menu that is invalid.  They are given this message when [onMenuForbiddenRemenu](#onMenuForbiddenRemenu) option has been turned on.    
 
 ### onMenuForbiddenRemenu    
 
-New in V4, this option will try to sort out if any given menu goes out of scope or is invalid in a real time effort and tries to bring the menu use back to an up-to-date menu back to the menu where they were or as close as nPose can.  This option works hand in hand with [onMenuForbiddenMessage](#onMenuForbiddenMessage) providing some feedback to the menu user as to what happened when they clicked an out-of-date menu button.
+New in V4, this option will try to sort out if any given menu goes out of scope or is invalid in a real time effort and tries to bring the menu use back to an up-to-date menu where they were or as close as nPose can.  This option works hand in hand with [onMenuForbiddenMessage](#onMenuForbiddenMessage) which provids some feedback to the menu user as to is doing when the menu they clicked is in an out-of-date or invalid menu.
