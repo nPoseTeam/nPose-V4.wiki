@@ -66,7 +66,7 @@ There are several key words that nPose is looking for when processing lines with
 | command                         | required nPose Version |
 | ------------------------------- | ---------------------- |
 | [LINKMSG](#linkmsg)             | 0.xx? - ∞              |
-| [~~PAUSE~~](#pause)                 | 2.00 - ∞               |
+| [~~PAUSE~~](#pause)             | 2.00 - 3.10            |
 | [UDPBOOL](#udpbool-udplist)     | 3.00 - ∞               |
 | [UDPLIST](#udpbool-udplist)     | 3.10 - ∞               |
 | [MACRO](#macro)                 | 3.00 - ∞               |
