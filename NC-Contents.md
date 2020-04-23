@@ -94,7 +94,9 @@ These key words are not recognized in V4 and are replaced by `XANIM`.
 
 `XANIM` works exactly as a `SCHMOE` line would in previous versions of nPose.  In that, when nPose sees `XANIM` lines in a card, all `XANIM` lines will be executed and thus changing all sitters in the seats referenced in each of those lines.
 
-Looking at the overall picture of what is happening, `XANIM` lines cannot create a seat in memory but it can replace (update) the seat information which is currently in memory.  The seats must exist already and is done by the simple command of `SEAT_INIT`.   See [SEAT_INIT](#seat_init) for usage.
+Looking at the overall picture of what is happening, `XANIM` lines cannot create a seat in memory but it can replace (update) the seat information which is currently in memory.  The seats must exist already and is created by the simple command of `SEAT_INIT`.  SEAT_INIT will create bare bones seat information which is not enough information to allow a sitter to be animated and will likely not be allowed to sit.   See [SEAT_INIT](#seat_init) for usage.    
+
+nPose will execute every `XANIM` line it sees in a single notecard.  Strongly advised to update all seats in the DEFAULTCARD so that all sitters have complete seat information before they sit.  Otherwise they will not be allowed to sit.
 
 The syntax is as follows:
 
@@ -103,17 +105,17 @@ The syntax is as follows:
 The syntax is written this way because there are 5 required elements (keyword,seat#, animationList, position vector, and and rotation vector) and the other element (facial) is optional.  The list of animations allows us to add bento animations to be run with the normal Avatar animation.    
 In previous versions of nPose we were able to supply one other optional bit of data which was the `seat name`.  If you wish to change the seat names which are used in the Change Seats sub menu, use the [DEF](NC-Contents#def) command.
 
-The position vector is an offset to either the root prim or the prim that the slave script is located in, depending on [Global Setting adjustRefRoot](https://github.com/nPoseTeam/nPose-V4/wiki/Setting-Global-Options).
+The position vector is an offset to either the root prim or the prim that the slave script is located in, depending on [Global Setting adjustRefRoot](https://github.com/nPoseTeam/nPose-V4/wiki/Setting-Global-Options#adjustrefroot).
 
 Similar to the notecard names, the core is expecting to see an data separator.  In the menu names the separator is the colon (`:`) but inside the notecard the separator is the vertical bar (`|`).  The information we need to give the core within a line beginning with the key word XANIM consists of the following:
 
 * Key word (vertical bar) seat# (vertical bar) animation name exactly (vertical bar) position vector (vertical bar) rotation vector (vertical bar) optional any facials we want to run (vertical bar) optional seat name.
 
-The animation name must match the name of the animation in the Contents tab of the edit window.  Copy/paste is the most reliable way to add the animation name.  The animation must also be in the contents of the prim.
+The animation name must match the name of the animation in the Contents tab of the edit window.  Copy/paste is the most reliable way to add the animation name.  The animation must also be in the contents of the prim where the Slave script resides.
 
 Vectors are written as follows <0.0, 0.0, 0.0>,  three numbers separated by a comma. <x offset, y offset, and z offset>.
 
-__To use facial animations you need the `nPose Facial/Layering Plugin`.__   
+__To use facial animations you need the `[nPose Facial/Layering Plugin](https://github.com/nPoseTeam/nPose-Facial-Layering-Plugin)`.__   
 Facial animations can be any of the internal animations found here: http://wiki.secondlife.com/wiki/Internal_Animations Call them by name. Multiple facials can be called by separating them with the tilde "~".
 
 #### Couples or groups of seats:
@@ -143,7 +145,7 @@ The syntax is as follows:
 The `SEAT_INIT` is a required command if this build will have sitters.  The only purpose of this command is to create a place in memory to hold information nPose needs to animate a seated Avatar.  
  
 The best place for `SEAT_INIT` line is inside the .init notecard.  It can go inside other notecards but unless for some reason the number of seats needed for this build changes, use the .init notecard.    
-Look [here](https://github.com/nPoseTeam/nPose-V4/blob/master/nPose%20Utility%20Notecards/.init) for the minimum required lines in the .init notecard.    
+Look [HERE](https://github.com/nPoseTeam/nPose-V4/blob/master/nPose%20Utility%20Notecards/.init) for the minimum required lines in the .init notecard.    
 
 [TOP](NC-Contents)
 
@@ -151,6 +153,7 @@ Look [here](https://github.com/nPoseTeam/nPose-V4/blob/master/nPose%20Utility%20
 See _**How-To**_ using PROP setup [Rezzing and Derezzing Props](https://github.com/nPoseTeam/nPose-V4/wiki/Rezzing-and-Derezzing-Props).
 
 **This command works only if you use the [prop script](https://github.com/nPoseTeam/nPose-Prop-Plugin) V1.00 or newer.**  
+**Version 4.00 of nPose requires prop script V4.00 or newer.**   
 The syntax is as follows:
 
 * `PROP|propName|<propPosition>|<propRotation>[|groupNumber|[quiet]]`
@@ -170,8 +173,7 @@ _**NOTE: For nPose control of props, props must have the prop plugin within thei
 
 ### ~~PROPDIE~~
 
-**This command works only if you use the [prop script](https://github.com/nPoseTeam/nPose-Prop-Plugin) V1.00.**  
-
+**This command works only if you use the [prop script](https://github.com/nPoseTeam/nPose-Prop-Plugin) V1.00.**   
 **This command has been removed with the release of nPose V4.00.  See [DIE](#die) instead.**  
 
 [TOP](NC-Contents)
@@ -253,7 +255,7 @@ Use ATTACH if the goal is to send the attach item to the user's inventory and at
 
 ### POS
 
-POS moves the Prop to position pos, where pos is in "NC" coordinates (relative to parent object and to be scalesd if the scale flag is set).  Use in conjunction with PROP_DO.
+POS moves the Prop to position pos, where pos is in "NC" coordinates (relative to parent object and to be scaled if the scale flag is set).  Use in conjunction with PROP_DO.
 
 The syntax is as follows:
 
@@ -316,7 +318,7 @@ Removed in V4.00
 
 ### ON_SIT
 
-**You need nPose V4.00 or higher for this to work**  
+**You need nPose V3.00 or higher for this to work**  
 
 The syntax is as follow:
 
@@ -325,13 +327,11 @@ The syntax is as follow:
 Example:
 `ON_SIT|1|PROP|propName|<0,0,0>|<0,0,0>` rezzes the prop propName if someone sits on this particular seat.
 
-_Note: This works like the old SATMSG but has an improved, more flexible syntax._  
-
 [TOP](NC-Contents)
 
 ### ON_UNSIT
 
-**You need nPose V4.00 or higher for this to work**  
+**You need nPose V3.00 or higher for this to work**  
 
 The syntax is as follow:
 
@@ -340,13 +340,11 @@ The syntax is as follow:
 Example:
 `ON_UNSIT|1|PROP_DO|*|*||DIE` removes all props if someone leaves this particular seat.
 
-_Note: This works like the old NOTSATMSG but has been improved for internal use and more flexible syntax._  
-
 [TOP](NC-Contents)
 
 ### TIMER
 
-**You need nPose V4.00 or higher for this to work**  
+**You need nPose V3.00 or higher for this to work**  
 
 The syntax is as follow:  
 
@@ -368,7 +366,7 @@ Triggers at a random time between 5 and 10 minutes. Triggers also after 5 minute
 
 ### TIMER_REMOVE
 
-**You need nPose V4.00 or higher for this to work**  
+**You need nPose V3.00 or higher for this to work**  
 
 The syntax is as follow:
 
@@ -417,12 +415,12 @@ The syntax is as follows:
 
 ### ~~SATMSG~~
 
-**Deprecated: Use ON_SIT instead**  
+**Use ON_SIT instead**  
 [TOP](NC-Contents)
 
 ### ~~NOTSATMSG~~
 
-**Deprecated: Use ON_UNSIT instead**  
+**Use ON_UNSIT instead**  
 [TOP](NC-Contents)
 
 ### PLUGINMENU
@@ -484,7 +482,8 @@ The syntax is as follows:
 * `UDPLIST|udpName=udpValue[|udpName=udpValue[|...]]`
 
 Defines a UDP (user defined permission)  
-Notice: Due a bug UDPLIST is not working in nPose V3.00
+UDPBOOL is a singe boolean (0/1) name-value pair.
+UDPLIST is a list of name-value pairs.
 
 [TOP](NC-Contents)
 
@@ -509,7 +508,6 @@ We then create a notecard with the name `SET:ChangeSeat{@passenger}` (here we us
 ```
 MENUPLUGIN|nPose_changeSeat|@passenger
 ```
-
 (and here we use the macro as a parameter for the nPose_changeSeat plugin)
 
 [TOP](NC-Contents)
