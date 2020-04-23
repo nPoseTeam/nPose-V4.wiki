@@ -309,9 +309,8 @@ It is recommended to use [PLUGINCOMMAND](#plugincommand) rather than LINKMSG bec
 [TOP](NC-Contents)
 
 ### ~~PAUSE~~
-Marked as depreciated.
 
-Try hard to avoid this command (it is evil), use the [TIMER](#timer) command instead._
+Removed in V4.00
 
 [TOP](NC-Contents)
 
