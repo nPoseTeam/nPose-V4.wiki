@@ -7,6 +7,7 @@
     * [[Adding Couples Sitters]]
     * [[Adding Multiple Singles]]
     * [[Rezzing and Derezzing Props]]
+    * [[Animesh as a Prop]]
   * [[Adjusting Poses]]
   * [Starter Videos (outdated)](http://docs.npose.org/en/latest/getting-started.html)
 
