@@ -8,6 +8,7 @@
     * [[Adding Multiple Singles]]
     * [[Rezzing and Derezzing Props]]
     * [[Animesh as a Prop]]
+    * [[UDPBOOL and Toggle Buttons]]
   * [[Adjusting Poses]]
   * [Starter Videos (outdated)](http://docs.npose.org/en/latest/getting-started.html)
 
