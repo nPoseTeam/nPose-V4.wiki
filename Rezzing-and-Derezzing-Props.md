@@ -93,5 +93,5 @@ This should be everything you need to have nPose temp attach this object.  Give 
 Detaching is exactly like making props die.  Use the PROP_DO as we did above.  If you'd like to call it by name, do the following:    
     * `PROP_DO|tempAttachObjectName|*||DIE`    
 
-
+If you wish to continue on and check out how to work with [Animesh as a prop](https://github.com/nPoseTeam/nPose-V4/wiki/Animesh-as-a-Prop), follow this link.
 
