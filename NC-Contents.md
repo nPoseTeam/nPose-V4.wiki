@@ -150,7 +150,7 @@ Look [HERE](https://github.com/nPoseTeam/nPose-V4/blob/master/nPose%20Utility%20
 [TOP](NC-Contents)
 
 ### PROP    
-See _**How-To**_ using PROP setup [Rezzing and Derezzing Props](https://github.com/nPoseTeam/nPose-V4/wiki/Rezzing-and-Derezzing-Props).
+See _**How-To**_ using PROP setup [Rezzing and Derezzing Props](https://github.com/nPoseTeam/nPose-V4/wiki/Rezzing-and-Derezzing-Props) and [Animesh as a Prop](https://github.com/nPoseTeam/nPose-V4/wiki/Animesh-as-a-Prop).
 
 **This command works only if you use the [prop script](https://github.com/nPoseTeam/nPose-Prop-Plugin) V1.00 or newer.**  
 **Version 4.00 of nPose requires prop script V4.00 or newer.**   
@@ -484,7 +484,7 @@ The syntax is as follows:
 Defines a UDP (user defined permission)  
 UDPBOOL is a singe boolean (0/1) name-value pair.
 UDPLIST is a list of name-value pairs.    
- _**How-To**_ set up and maintain [UDPBOOL](https://github.com/nPoseTeam/nPose-V4/wiki/UDPBOOL-and-Toggle-Buttons).
+ See _**How-To**_ set up and maintain [UDPBOOL](https://github.com/nPoseTeam/nPose-V4/wiki/UDPBOOL-and-Toggle-Buttons).
 
 [TOP](NC-Contents)
 
