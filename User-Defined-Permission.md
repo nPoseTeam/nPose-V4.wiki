@@ -34,7 +34,8 @@ The `list` type expects a list of Avatar UUIDs (concentrated into a string) as t
 ### `nPose DayNight Plugin`
 
 This shows you the use of the `bool` type. You may also find it here:  
-[[https://github.com/LeonaMorro/nPose-DayNight-plugin]]
+[[https://github.com/LeonaMorro/nPose-DayNight-plugin]]    
+This shows you the use of `bool` type for [toggle buttons](https://github.com/nPoseTeam/nPose-V4/wiki/UDPBOOL-and-Toggle-Buttons).   
 
 ### `nPose AccessControlList Plugin`
 
