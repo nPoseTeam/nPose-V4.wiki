@@ -483,7 +483,8 @@ The syntax is as follows:
 
 Defines a UDP (user defined permission)  
 UDPBOOL is a singe boolean (0/1) name-value pair.
-UDPLIST is a list of name-value pairs.
+UDPLIST is a list of name-value pairs.    
+ _**How-To**_ set up and maintain [UDPBOOL](https://github.com/nPoseTeam/nPose-V4/wiki/UDPBOOL-and-Toggle-Buttons).
 
 [TOP](NC-Contents)
 
