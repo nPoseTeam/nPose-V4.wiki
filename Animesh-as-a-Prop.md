@@ -85,3 +85,5 @@ Done.  Now it should all work as planned.  But we have a problem: Each time the 
 Add two vertical bars and the word quiet like this: `||quiet`    
 
 I hope this will give you a good idea of how this all works so that you can pursue your own ideas using animesh.
+
+If you wish to clean up the sub menu we've created follow on to[UDPBOOL and Toggle Buttons](https://github.com/nPoseTeam/nPose-V4/wiki/UDPBOOL-and-Toggle-Buttons).
