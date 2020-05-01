@@ -51,7 +51,7 @@ Next we need a way to derez the animesh prop
 * Edit the notecard and add the following line:
     * `PROP_DO|AnimeshName|*||DIE`
 * Save and close the notecard    
-*Add it to your build
+* Add it to your build
 
 Now you can click this menu button to derez the animesh prop.
 
@@ -86,4 +86,4 @@ Add two vertical bars and the word quiet like this: `||quiet`
 
 I hope this will give you a good idea of how this all works so that you can pursue your own ideas using animesh.
 
-If you wish to clean up the sub menu we've created follow on to[UDPBOOL and Toggle Buttons](https://github.com/nPoseTeam/nPose-V4/wiki/UDPBOOL-and-Toggle-Buttons).
+If you wish to clean up the sub menu we've created follow on to [UDPBOOL and Toggle Buttons](https://github.com/nPoseTeam/nPose-V4/wiki/UDPBOOL-and-Toggle-Buttons).
