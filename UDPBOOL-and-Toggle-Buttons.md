@@ -1,6 +1,6 @@
 ### UDPBOOL and Toggle Buttons
 
-Here is a way to control menu buttons such that only the relavent button will appear.  The example I will use is to only display the `SET:Animes:Rez button if the animesh is NOT rezzed and only display the `SET:Animesh:Derez button if the animesh IS rezzed which we made in [Animesh as a Prop](https://github.com/nPoseTeam/nPose-V4/wiki/Animesh-as-a-Prop).
+Here is a way to control menu buttons such that only the relavent button will appear.  The example I will use is to only display the `SET:Animes:Rez` button if the animesh is NOT rezzed and only display the `SET:Animesh:Derez` button if the animesh IS rezzed which we made in [Animesh as a Prop](https://github.com/nPoseTeam/nPose-V4/wiki/Animesh-as-a-Prop).
 
 For this task we will use a UDPBOOL in a button permission.  We will need to initialize a UDPBOOL in a place we know that the animesh would NOT be rezzed so we will initialize it in the .init notecard.
 * Edit the .init notecard in your build
