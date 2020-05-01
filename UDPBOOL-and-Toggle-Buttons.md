@@ -20,9 +20,9 @@ In each of these cards we must change the state of AnimeshRezzed.  First lets lo
     * `UDPBOOL|AnimeshRezzed=0` because if this notecard is run, AnimeshRezzed should be false
 Now we can use the UDPBOOL as a Button Permission in the notecard names such that only one of the buttons will be displayed, the one which is appropriate.
 * Edit the name of `SET:Animesh:Rez` and change it as follows:
-    * `SET:Animesh:Rez{!AnimeshRez}  This button will show only when AnimeshRezzed=0
+    * `SET:Animesh:Rez{!AnimeshRez}`  This button will show only when AnimeshRezzed=0
 * Edit the name of `SET:Animesh:Derez` and change it as follows:
-    * `SET:Animesh:Derez{AnimeshRezzed}  This button will show only when AnimeshRezzed=1
+    * `SET:Animesh:Derez{AnimeshRezzed}`  This button will show only when AnimeshRezzed=1
 
 Done.  Give it a try.    
 This little exercise shows you how to create UDPBOOLs and how to maintain the status so they can be used in a Button Permission.  UDPBOOLs can also be created and used as Line Permissions so that certain lines within notecards can be run or not run depending on situations you create and maintain a status.
