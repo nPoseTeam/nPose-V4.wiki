@@ -12,7 +12,7 @@ We will have to control the state of AnimeshRezzed and change it's state when re
 * `SET:Animesh:Rez`
 * `SET:Animesh:Derez`
 In each of these cards we must change the state of AnimeshRezzed.  First lets look at the Rez notecard:
-* Edit the `SET:Animesh:Rez` notecard and add a line as follows:
+* Edit the `SET:Animesh:Rez` notecard and add a line as follows:    
     * `UDPBOOL|AnimeshRezzed=1` because if this notecard is run, AnimeshRezzed should be true
 * Save and close
 * Edit the `SET:Animesh:Derez` notecard
