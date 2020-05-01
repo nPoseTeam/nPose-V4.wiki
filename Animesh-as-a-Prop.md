@@ -7,12 +7,12 @@ In this exercise you will use some advanced features that nPose provides, as wel
 Set up the animesh:    
 
 Rez the animesh and edit it.  In the contents tab of the edit window, add the following items:
-* `nPose Animesh Plugin V0.16.3`
-* `nPose Prop Plugin V4.00`
-* `npose-listen forward`
-* `npose-listen left`
-* `npose-listen right`
-* `npose-storyteller`    
+`nPose Animesh Plugin V0.16.3`
+`nPose Prop Plugin V4.00`
+`npose-listen forward`
+`npose-listen left`
+`npose-listen right`
+`npose-storyteller` 
 If you do not have these items, contact Howard Baxton in world and he will provide them to you.  The alternative is to use your own poses and get the plugin from github [HERE](https://github.com/nPoseTeam/nPose-Animesh-Plugin).    
 _**The animesh must have the animations it will need inside it's own contents and the animations should have at a minimum of copy permissions.**_    
 Once the animesh plugin script and animations it will use are loaded into the animesh contents, it is ready to use.
