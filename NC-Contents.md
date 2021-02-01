@@ -391,11 +391,18 @@ this commands will remove all timers
 **You need nPose V4.00 or higher for this to work**  
 **You need the [nPose SAT-NOTSAT Plugin](https://github.com/nPoseTeam/nPose-SAT-NOTSAT-Plugin) V4.00 or higher for this to work**
 
-ON_X commands are seat specific (unlike ON_SIT and ON_UNSIT which is notecard specific).  Once an ON_X command is set, they remain set until either an empty command of like are issued or when .init card is run.
+ON_X commands are seat specific (unlike ON_SIT and ON_UNSIT which is notecard specific).  Once an ON_X command is set, they remain set until either an empty command of like are issued or when .init card is run.  Thus the .init is the perfect place for these commands.
 
 The syntax is as follows:
 
-- ON_X|csv seat#s|nPose command
+- ON_ENTER|csv seat#s|nPose command
+- ON_EXIT|csv seat#s|nPose command
+- ON_NEW|csv seat#s|nPose command
+- ON_LOST|csv seat#s|nPose command
+- ON_ALL_EMPTY|nPose command
+- ON_ALL_NOT_EMPTY|nPose command
+- ON_ALL_FULL|nPose command
+- ON_ALL_NOT_FULL|nPose command
 
 
 
