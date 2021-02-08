@@ -4,6 +4,7 @@
 
 * Getting started
   * [[Simple Single Sitter]]
+    * [[Adjusting Poses]]
     * [[Adding Couples Sitters]]
     * [[Adding Multiple Singles]]
     * [[Rezzing and Derezzing Props]]
