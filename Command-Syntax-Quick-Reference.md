@@ -8,6 +8,7 @@ To see more details about a specific command, click the link in the Command colu
 | [DEF](NC-Contents#def)    |`DEF\|keyword\|seat#=setting[\|seat#=setting]`                                |
 | [DEFAULTCARD](NC-Contents#defaultcard)    |`DEFAULTCARD\|ncName`                                |
 | [DIE](NC-Contents#die)    |`Used with [PROP_DO](NC-Contents#prop_do)'                                |
+| [DOCARD](NC-Contents#docard)    |`DOCARD\|ncName`                                |
 | [LINKMSG](NC-Contents#linkmsg)    |`LINKMSG\|arbNum\|message[\|%AVKEY%]`                                |
 | [MACRO](NC-Contents#macro)    | `MACRO\|macroName=macroValue[\|macroName=macroValue[\|...]]` |
 | [MENUPROMPT](NC-Contents#menuprompt)    | `MENUPROMPT\|theText` |
