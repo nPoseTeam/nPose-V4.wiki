@@ -36,4 +36,4 @@ To see more details about a specific command, click the link in the Command colu
 | [TIMER_REMOVE](NC-Contents#timer_remove)     |`TIMER_REMOVE[\|(csv list)Names]`                                |
 | [UDPBOOL](NC-Contents#udpbool-udplist)     |`UDPBOOL\|udpName=udpValue[\|udpName=udpValue[\|...]]`                                |
 | [UDPLIST](NC-Contents#udpbool-udplist)      |`UDPLIST\|udpName=udpValue[\|udpName=udpValue[\|...]]`                                |
-| [XANIM](NC-Contents#xanim)     |`XANIM\|seat#\|animationName\|<0,0,0>\|<0,0,0>[\|facial[\|seat name]]`                                |
+| [XANIM](NC-Contents#xanim)     |`XANIM\|seat#\|animationName\|<0,0,0>\|<0,0,0>[\|facial]`                                |
