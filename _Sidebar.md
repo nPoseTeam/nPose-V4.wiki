@@ -17,6 +17,7 @@
   * [[Setting Global Options]]
   * [[Command Syntax Quick Reference]]
   * [[NC Contents]]
+    * [[Line Permissions]]
   * [[Placeholders]]
   * [[Utility Notecards]]
   * [[Menu System]]
