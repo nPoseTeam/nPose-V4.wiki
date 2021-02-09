@@ -1,0 +1,1 @@
+For each line inside the card a line permission can be set. The permission is coded to the end of a command KeyWord and is surrounded by {}. It contains KEYWORDS and OPERATORS.
