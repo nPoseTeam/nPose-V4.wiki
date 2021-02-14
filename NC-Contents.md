@@ -92,7 +92,7 @@ These key words are not recognized in V4 and are replaced by `XANIM`.
 
 ### XANIM
 
-`XANIM` works exactly as a `SCHMOE` line would in previous versions of nPose.  In that, when nPose sees `XANIM` lines in a card, all `XANIM` lines will be executed and thus changing all sitters in the seats referenced in each of those lines.
+`XANIM` works exactly as a `SCHMOE` line would in previous versions of nPose.  nPose will run every `XANIM` line in the notecard but does not mean that the number of `XANIM` lines need to equal one for every seats.  This means that we can change poses for some (but not necessarily all) sitters in any one card.
 
 Looking at the overall picture of what is happening, `XANIM` lines cannot create a seat in memory but it can replace (update) the seat information which is currently in memory.  The seats must exist already and is created by the simple command of `SEAT_INIT`.  SEAT_INIT will create bare bones seat information which is not enough information to allow a sitter to be animated and will likely not be allowed to sit.   See [SEAT_INIT](#seat_init) for usage.    
 
