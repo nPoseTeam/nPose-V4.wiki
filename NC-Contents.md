@@ -190,7 +190,7 @@ The syntax is as follows:
 
 ### PROP_DO
 
-There is a significant change in the way nPose rezzes and communicates with props (all things rezzed).  There is one script (`nPose Prop Plugin V4.00`) that handles rezzing and communications (both sending and receiving), thus the prop plugin must be added in with the main scripts (for rezzing and sending/receiving data) and in the contents of all things rezzed (props, temp attach items, click to temp attach items, and attach items).  This is everything except the Admin HUD and the Adjusters.
+There is a significant change in the way nPose rezzes and communicates with props (all things rezzed).  There is one script (`nPose Prop Plugin V4.00`) that handles rezzing and communications (both sending and receiving), thus the prop plugin must be added in with the main scripts (for rezzing and sending/receiving data) and in the contents of all things rezzed (props, temp attach items, click to temp attach items, and attach items).  This is everything except the Adjusters.
 
 The `PROP_DO` command is used in all notecards when it is vital to send commands and such to props from the main build.
 
