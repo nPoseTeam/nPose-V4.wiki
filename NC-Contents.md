@@ -536,7 +536,7 @@ _Note: only use one `MENUPROMPT` line inside a NC. Permissions can not be used f
 
 The syntax is as follows:
 
-* `PLUGINCOMMAND|commandName|linkMessageNumber
+* `PLUGINCOMMAND|commandName|linkMessageNumber`
 
 `commandName`: the command you want to define
 `linkMessageNumber`: the number you want to use
@@ -549,7 +549,7 @@ Defines a new NC command. Should be used inside the `.init` NC only.
 
 The syntax is as follows:
 
-* `DEF|keyword|seat#=setting[|seat#=setting]
+* `DEF|keyword|seat#=setting[|seat#=setting]`
 
 Keywords (case insensitive):
 
