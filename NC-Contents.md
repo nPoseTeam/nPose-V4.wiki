@@ -563,6 +563,6 @@ seatName is the seat name we see in the list of open seats in the Change Seats m
 
 seatPerm could prevent others from sitting a certain seat and reserve that seat for the owner for example.
 
-- DEF|seatPerm|1=owner|2=group|3=public
+- DEF|seatPerm|1=owner|2=group
 
 [TOP](NC-Contents)
