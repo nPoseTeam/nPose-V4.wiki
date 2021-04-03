@@ -19,3 +19,7 @@ Examples:
 | %SCALECUR%    | 3.00 - ∞               | the dimensions (vector) of the prim where the nPose Core script is placed. Mainly to be used with the Prim Params Editor |
 | %SCALEREF%    | 3.00 - ∞               | reference dimensions (vector) that can be set via the OPTION command. Mainly to be used with the Prim Params Editor |
 | %USERNAME%    | 3.00 - ∞               | the current menu users username                              |
+| %OWNER.KEY%    | 4.00 - ∞               | the current owners key                              |
+| %X.KEY%%    | 4.00 - ∞               | X is the seat number, returns sitters key                              |
+| %X.NAME%    | 4.00 - ∞               | X is the seat number, returns sitters name                              |
+| %X.SEATNAME%    | 4.00 - ∞               | X is the seat number, returns the seat name                              |
