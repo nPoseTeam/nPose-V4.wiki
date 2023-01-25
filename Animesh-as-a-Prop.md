@@ -33,7 +33,7 @@ Now we are ready to rez the animesh.
 * Make a notecard in your inventory and name it `SET:Animesh:Rez`    
 * Edit the notecard and add the following lines:    
     * `PROP|AnimeshName|<0,0,1>|<0,0,0>`    
-    * `PROP_DO|AnimeshName|*||XANI_MESH|AnimeshName|body|npose-listen right`    
+    * `PROP_DO|AnimeshName|*||XANI_MESH|AnimeshName|body|npose-listen right|<0,0,1>|<0,0,0>`    
 * Save and close the notecard    
 * Add it to your build    
 
